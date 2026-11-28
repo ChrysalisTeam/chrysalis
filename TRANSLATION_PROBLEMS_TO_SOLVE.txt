@@ -8,7 +8,7 @@ TRANSLATION ISSUES TO SOLVE (FR -> EN)
 #     mysteryparty_archives/audio/Vocal enigmas/treasure_enigma_charade_by_meredice_for_octave_fr.mp3
 #     (in English, the torn animal book is now mere decoration).
 #     DRAFT in English (Windows Zira TTS voice, to be replaced by a human recording): treasure_enigma_charade_by_meredice_for_octave_en.mp3
-#     Same for the whispered briefcase code 625-993: venture_prins_common_family_chest_code_en.mp3 (draft, to re-record as a whisper)
+#     Same for the whispered briefcase code: venture_prins_common_family_chest_code_en.mp3 ("For the family chest, use the code 625-993", draft, to re-record as a whisper)
 #  2. Archives - cipher images: the Thief's ogham memo, the "useless well" hieroglyphs and the hologram pyramid hieroglyphs are now
 #     re-encoded in English (DONE); still French: the Anthropologist's seven polychromatic/anaglyph messages
 #     (GRIMOIRE TRACEUR, DOMAINE INTERDIT...).
