@@ -5,6 +5,12 @@ CHRYSALIS: DESCENT RPG MANUAL 1.0
 
     This role-playing scenario, and the artistic works it contains, are part of the `Chrysalis Project <http://chrysalis-game.com>`_. They are licensed under `Creative Commons: Attribution, Non-Commercial, Derivatives Allowed <http://creativecommons.org/licenses/by-nc/3.0/>`_, except for the photographs, which are the property of their respective authors, and are reproduced with their permission. Any criticism or suggestions are welcome, with a view to improving this game.
 
+.. note::
+
+   This manual was translated from French. Some translation errors may remain,
+   and some media (images, documents, audio recordings, props...) may still be untranslated.
+
+
 
 .. TODO: traps, clues, puzzles, to be added here and there, depending on the players' experience (in particular, relating to *geology and concretions?*)
 
