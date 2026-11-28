@@ -5,6 +5,8 @@
 # Hierarchical settings, can be extended/overridden at various level
 "settings":
   "rst2pdf_conf_file": "themes/rst2pdf.conf"
+  "docutils_conf_file": "../../common_assets/docutils.conf"
+  "rst2pdf_smart_quotes": 0  # docutils.conf enables its own language-aware smart quotes
   "rst2pdf_extra_args": "--stylesheets=layout_large_fonts"  # E.g. --stylesheets=with_cover_and_background
 
 # Hierarchical jinja2 variables, can be extended/overridden at various level
