@@ -173,7 +173,7 @@ The Sabarith agent Obsidian, present at the evening as "Inspector Shark's deputy
 
 - the Masslavian agents know that the {% symbol "Cafe Bargarac in Alifir" for "akarith_sect_den_bar" %} serves as a den for Akarith Purifiers {% xfact 'misc_akarith_assassins_den_in_alifir_ignored_by_masslavians' %}
 - Cynthia receives a misspelt trap message which, once geolocated, points to the address of the {% symbol "Cafe Bargarac in Alifir" for "akarith_sect_den_bar" %}
-- the card game sold by Alphonse contains a coded message announcing a meeting of the Purifiers at the Purineur Brasserie. {% xitem 'card_game_with_unreadable_manual' is needed %} *GM note: the coded message prop is in French, it decodes to "FRERES RDV DEMAIN SOIR AU PURINEUR" ("brothers, meet tomorrow evening at the Purineur"); if needed, give the players this translation once they have decoded it.*
+- the card game sold by Alphonse contains a coded message announcing a meeting of the Purifiers at the Purineur Brasserie. {% xitem 'card_game_with_unreadable_manual' is needed %}
 - a strange radio spot gives the Purineur Brasserie some rather counter-productive publicity
 
 If agent Obsidian reports one of these 2 bars to Inspector Shark, nothing happens.
@@ -181,7 +181,7 @@ On the other hand, the Sabarith secret services can raid it ("Heavy-handed opera
 
 Findings brought back by the raid, whichever of the 2 bars is targeted:
 
-- coded message, on the back of a sketch of Salima sent by courier, {% symbol "MO IS COVERING US - DELIVERY OK – 17 AUBONPICHET TAVERNS SUBDUED OUT OF 1238" for "akarith_sect_coded_message" %}, decipherable with Cynthia's help. {% xfact "cynthia_knows_secret_codes_of_modern_akarith_sects" as author %} *GM note: the coded message prop is in French, it decodes to "MO NOUS COUVRE - LIVRAISON OK - 17 TAVERNES AUBONPICHET SOUMISES SUR 1238"; if needed, give the players the English text above once they have decoded it.*
+- coded message, on the back of a sketch of Salima sent by courier, {% symbol "MO IS COVERING US - DELIVERY OK – 17 AUBONPICHET TAVERNS SUBDUED OUT OF 1238" for "akarith_sect_coded_message" %}, decipherable with Cynthia's help. {% xfact "cynthia_knows_secret_codes_of_modern_akarith_sects" as author %}
 - pocket watch which, once biophysically analysed via Anthropia, reveals Lordanian metals, Akarith pollens in the drug as well as "lime-blossom liqueur vapours" in the drug (which narrows it down to about 80 AuBonPichet taverns serving this drink); the World Scanner, for its part, gives some thirteen districts in the big Sabarith cities (regions of Salima/Belez, Alifir, Faeran and Cazoar), districts containing in total some sixty AuBonPichet taverns. Having both clues (the taverns serving lime-blossom liqueur, within these districts) makes it possible to pinpoint exactly the 17 subdued taverns; the GM gives this result to Obsidian via the "Preparation of a simultaneous assault" email (see its GM hint).
 
 The consuls may raise hell, internally, following this first investigation into a gambling den they are trying to protect.
@@ -545,7 +545,7 @@ Trying to keep the treasure entirely for oneself may therefore result in complet
 - the old neighbour's farm previously belonged to Loyd Georges, she has heard of the disappearance of the "Precious Cauldron"
 
 - a mysterious encrypted scroll is in Loyd Georges' safe, along with his will, and it is bequeathed to Cynthia.
-- the inherited scroll mentions the "roots of the baobab", in the form of a secret code that Opal can decipher  {% xfact "opal_knows_standard_secret_codes" as author %} *GM note: the hieroglyph picture of the scroll is in French, it decodes to "SOUS RACINES DE BAOBAB" ("under baobab roots"); if needed, give Opal this translation once he has decoded it.*
+- the inherited scroll mentions the "roots of the baobab", in the form of a secret code that Opal can decipher  {% xfact "opal_knows_standard_secret_codes" as author %}
 - Loyd Georges' servants are categorical, there has never been a single baobab on the Loyd estate; but this word reminds them of an anecdote about the young Loyd Markis, they no longer remember which.
 - an excerpt from Loyd Markis's biography indicates that for him the Baobab is "the majestic tree whose fruit is on the lips of the autumnal bust"
 - this refers to one of Arcimboldo's Four Seasons paintings, displayed on the wall; the bust representing Autumn has a chestnut for a mouth

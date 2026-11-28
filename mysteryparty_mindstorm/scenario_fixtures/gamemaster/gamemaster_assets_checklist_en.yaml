@@ -115,7 +115,7 @@
   -
     - "Loyd Georges' will {% xitem 'loyd_georges_last_wills' is provided %}"
     - "Transparent ovoid box \"FOR WADEN\" containing the giant ring {% xitem 'giant_ring_in_box' is provided %}"
-    - "Coded scrolls of the Loyd family in the leather book cover (the hieroglyph prop is in French: SOUS RACINES DE BAOBAB = under baobab roots, see the GM manual) {% xitem 'lg_legacy_coded_scrolls' is provided %}"
+    - "Coded scrolls of the Loyd family in the leather book cover {% xitem 'lg_legacy_coded_scrolls' is provided %}"
     - "Pouch with an assortment of diamonds (total value about 200¤)"
     - "Folder marked \"Highly Confidential\" with Waden's letter describing his laboratory"
 
@@ -146,7 +146,7 @@
     - "Tropical nuts and remains of blue Liqueur (stored in the kitchen, offered the day before to Loyd Georges) {% xfact 'malachite_offers_nuts_to_lg' as author %} {% xfact 'amethyst_offers_liquor_to_lg' as author %}"
     - "Pouch of \"bay leaves\" (actually oleander) behind the kitchen condiments, with a \"Bibine Express\" flyer {% xitem 'oleander_ingredient_pouch' is provided %}"
     - "\"Jane Pectoral Paste\" box under the \"Baobab\", containing the riddle leading to the \"Precious Cauldron\" {% xitem 'paste_box_with_precious_cauldron_enigma' is provided %}"
-    - "Sketch of Salima with the coded message \"MO is covering us, delivery OK\" etc. on its back, sent by courier to Obsidian if one of the 2 bars (Cafe Bargarac in Alifir or Purineur Brasserie) is raided (the prop is in French: MO NOUS COUVRE - LIVRAISON OK...; give the English text of the GM manual once it is decoded)"
+    - "Sketch of Salima with the coded message \"MO is covering us, delivery OK\" etc. on its back, sent by courier to Obsidian if one of the 2 bars (Cafe Bargarac in Alifir or Purineur Brasserie) is raided"
     - "Letter from Judicator Praeves, in a padded envelope (anonymous P.O. box of the neighbouring hamlet) {% xitem 'judicator_praeves_letter_and_lily_juice' is provided %}"
     - "\"Venture Prins\" fake book (containing a note urging the reader to look out of the study window) {% xitem 'venture_prins_fake_book' is provided %}"
 
@@ -207,7 +207,7 @@
     - "1 silver cartridge, 12 gauge, unused [100¤] {% xitem 'single_caliber_12_cartridge' is provided %}"
     - "1 relic: my old wallet and step counter [100¤] {% xitem 'old_alphonse_wallet' is provided %}"  # contains the pass card dedicated ONLY to the mailbox
     - "1 Authentic replica of Loyd Georges' golden pass card, non-functional [100¤]"  # to swap it with the REAL golden pass card
-    - "1 deck of cards (manual sadly undecipherable), found yesterday in the gambling den {% symbol 'La Murge de Salima' for 'alphonse_alibi_bar' %} [100¤] {% xitem 'card_game_with_unreadable_manual' is provided %}"   # secret word of the Purifiers, giving an appointment the next day at the Purineur; GM NOTE (never in the label, which is printed on the players' sales menu): the coded message prop is in French, FRERES RDV DEMAIN SOIR AU PURINEUR = brothers, meet tomorrow evening at the Purineur (see the GM manual)
+    - "1 deck of cards (manual sadly undecipherable), found yesterday in the gambling den {% symbol 'La Murge de Salima' for 'alphonse_alibi_bar' %} [100¤] {% xitem 'card_game_with_unreadable_manual' is provided %}"   # secret word of the Purifiers, giving an appointment the next day at the Purineur
     - "1 high-tech CHROMIA pen found in the manor [100¤] {% xitem 'chromia_spy_pen' is provided %}"   # Malachite's spy pen, found in the library: conversation of Opal and Lydia
     - "1 cave octopus tentacle [100¤] {% xitem 'octopus_tentacle_in_bottle' is provided %}"
     - "1 juice (dark red) of red-skinned Akarith land mushroom [100¤] {% xitem 'red_land_mushroom_juice' is provided %}"
