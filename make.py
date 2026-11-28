@@ -71,13 +71,18 @@ def main():
     has_folder = len(argv) >= 2 and argv[0] in ("build", "clean") and not argv[1].startswith("-")
     folder = argv.pop(1) if has_folder else None
     args, storygen_args = parser.parse_known_args(argv)
+    if folder is None:
+        misplaced = [arg for arg in storygen_args if not arg.startswith("-") and (REPO_ROOT / arg).is_dir()]
+        if misplaced:
+            parser.error("the game folder (%s) must come right after the command, e.g. 'make.py %s %s ...'"
+                         % (misplaced[0], args.command, misplaced[0]))
 
     projects = [resolve_project(folder)] if folder else find_all_projects()
 
     if args.command == "build":
-        languages = args.lang or LANGUAGES  # Translated projects must be built once per language
+        languages = list(dict.fromkeys(args.lang or LANGUAGES))  # Translated projects must be built once per language
     else:
-        languages = args.lang or [None]  # Without language, storygen cleans the files of all languages
+        languages = list(dict.fromkeys(args.lang or [None]))  # Without language, storygen cleans all languages' files
 
     start_time = time.monotonic()
     failures = []
