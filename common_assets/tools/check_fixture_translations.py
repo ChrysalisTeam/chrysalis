@@ -54,6 +54,9 @@ MARKUP_REGEXES = [
     re.compile(r"^\s*:[\w-]+:", re.MULTILINE),  # RST directive options
 ]
 
+# note added at the top of the English manuals only, which has no French counterpart
+TRANSLATION_NOTE_REGEX = re.compile(r"\.\. note::\s+This manual was translated from French\..*?untranslated\.\s*", re.DOTALL)
+
 # heuristic to spot French text left untranslated
 FRENCH_HINT_REGEX = re.compile(r"\b(les|des|est|une|vous|nous|avec|dans|pour|qui|que|sont|leur|été|à)\b", re.IGNORECASE)
 
@@ -133,6 +136,7 @@ def compare_trees(fr, en, path, errors, warnings):
             compare_trees(fr_item, en_item, path + [index], errors, warnings)
 
     elif isinstance(fr, str):
+        en = TRANSLATION_NOTE_REGEX.sub("", en)
         if fr != en and IDENTIFIER_REGEX.match(fr.strip()) and not (path and path[-1] in TRANSLATABLE_IDENTIFIER_KEYS):
             errors.append("%s: identifier-like value changed: %r -> %r" % (location, fr, en))
         if _markup_counter(fr) != _markup_counter(en):
