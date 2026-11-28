@@ -5,8 +5,10 @@ TRANSLATION ISSUES TO SOLVE (FR -> EN)
 #  !!!!!! STILL OPEN, WAITING ON THE AUTHOR !!!!!!  (details in the entries marked "BLOCKED ON AUTHOR" below)
 #
 #  1. Archives - Whispering Box: record an English MP3 of the Blowtorch charade (EN clue ODT p159-163), next to
-#     mysteryparty_archives/audio/Vocal enigmas/treasure_enigma_charade_by_meredice_for_octave.mp3
+#     mysteryparty_archives/audio/Vocal enigmas/treasure_enigma_charade_by_meredice_for_octave_fr.mp3
 #     (in English, the torn animal book is now mere decoration).
+#     DRAFT in English (Windows Zira TTS voice, to be replaced by a human recording): treasure_enigma_charade_by_meredice_for_octave_en.mp3
+#     Same for the whispered briefcase code 625-993: venture_prins_common_family_chest_code_en.mp3 (draft, to re-record as a whisper)
 #  2. Archives - cipher images: the Thief's ogham memo, the "useless well" hieroglyphs and the hologram pyramid hieroglyphs are now
 #     re-encoded in English (DONE); still French: the Anthropologist's seven polychromatic/anaglyph messages
 #     (GRIMOIRE TRACEUR, DOMAINE INTERDIT...).
@@ -35,7 +37,7 @@ Archives (mysteryparty_archives/scenario_fixtures/)
      (B + LOW). My third lights your way in the dark (TORCH)..." - only if the physical scanimation book contains cattle: author must check
      its animals and pick one with a usable sound/name. Fallback: keep the EN charade, remove the p158 hint tag from ingame_clues_archives_en.odt,
      drop "IMPORTANT" in checklist_en.yaml:98 and reword phantom_octave_sheet_en.rst:56 ("in the French version only"). In all cases an
-     English MP3 must be recorded (only mysteryparty_archives/audio/Vocal enigmas/treasure_enigma_charade_by_meredice_for_octave.mp3, French, exists);
+     English MP3 must be recorded (only mysteryparty_archives/audio/Vocal enigmas/treasure_enigma_charade_by_meredice_for_octave_fr.mp3, French, exists);
      note it in checklist_en.yaml:163.
   => VERIFIED: OK (EN p155 solution BLOWTORCH vs FR CHAT-LU-MOTS; B+LOW+TORCH spells BLOWTORCH). Precisions: phantom_octave_sheet_en.rst:56
      reads "puzzle of Mérédice's Whispering Box" and sits in the shared macro octave_and_archivist_common_knowledge_for_sheets, so the
@@ -47,7 +49,7 @@ Archives (mysteryparty_archives/scenario_fixtures/)
      macro, fixes the Archivist sheet too). The "cattle/low" re-tie is speculative (nothing says the book has cattle) and its line
      is 78 chars vs 49 for FR p161. Record an EN MP3 and note it at checklist_en.yaml:163.
   => PARTLY DONE (cba1e14..b794ef8): FINAL fallback applied: EN ODT p158 torn-book hint tag removed, checklist_en.yaml:98 tag and IMPORTANT dropped ("mere decoration in the English version"), phantom_octave_sheet_en.rst:56 reworded (shared macro, so the Archivist sheet follows), checklist_en.yaml:163 notes the missing EN MP3; clue page counts unchanged (51/51)
-  => !!!!!! BLOCKED ON AUTHOR !!!!!!: record an English MP3 of the Blowtorch charade (EN ODT p159-163) for the Whispering Box, and drop it next to mysteryparty_archives/audio/Vocal enigmas/treasure_enigma_charade_by_meredice_for_octave.mp3
+  => !!!!!! BLOCKED ON AUTHOR !!!!!!: record an English MP3 of the Blowtorch charade (EN ODT p159-163) for the Whispering Box, and drop it next to mysteryparty_archives/audio/Vocal enigmas/treasure_enigma_charade_by_meredice_for_octave_fr.mp3
 
 - Clue ODT cipher images still spell French in the EN clues (same pictures in both ODTs, as for Mindstorm, see the "Ventes Privées
   d'Alphonse" and "Props in French" entries): the hieroglyphs of the "useless well" sign decode to PUITS INUTILE
