@@ -16,7 +16,7 @@
     - "feuilles vierges pour les documents que les joueurs rédigent eux-mêmes, s'ils ne les ont pas préparés : traces réseau de Topaz {% xitem 'network_traces_on_amethyst_for_topaz' is provided %} et trames téléphoniques de Shark {% xitem 'abnormal_phone_frames_for_shark' is provided %}"
 
 -
-  - "Indices initialement détenus par les joueurs"  # BEWARE KEEP IN SYNC WITH "email_attachments" ZODB overrides
+  - "Indices initialement détenus par les joueurs"
   -
     - "Amethyst - Rapport lordanien sur l'équilibre des forces armées en Midolie,{% xitem 'lordanian_report_on_midolian_armies_balance_for_amethyst' is provided %} Ingrédients avancés de l'Élixir Berserk,{% xitem 'berserk_elixir_advanced_ingredients_for_amethyst' is provided %} et Lettre d'Emilos Loakim volée dans la boite aux lettres du manoir {% xitem 'stolen_manor_letter_for_amethyst' is provided %}"
     - "Garnet - Lampe torche UV {% xitem 'document_authentication_lamp_for_garnet' is provided %}"
