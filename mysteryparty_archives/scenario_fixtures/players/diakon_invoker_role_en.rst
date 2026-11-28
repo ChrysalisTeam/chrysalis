@@ -33,7 +33,7 @@ The most common and versatile of ritual drawings is undoubtedly the **{% symbol 
 
 Mastery of such pentacles is undoubtedly the most complex art of your discipline; only the great mystics of the monastery know how to create them, and it is a process that easily takes several hours. Anyone trained in the invocatory arts can, however, activate and use an existing pentacle.
 
-A pentacle is never dangerous in itself; {% symbol "initiates" for "ritualist_kind_name" %} and non-initiates alike can walk on it without fear. However, one must never step into it during a ritual, on pain of being unwittingly involved in it. {% xfact "pentacle_is_not_harmful_oustide_rituals" %}
+A pentacle is never dangerous in itself; {% symbol "initiates" for "ritualist_kind_name" %} and non-initiates alike can walk on it without fear. However, one must never step into it during a ritual, on pain of being unwittingly involved in it. {% xfact "pentacle_is_not_harmful_outside_rituals" %}
 
 **Magic seals are distant variants of pentacles**; they take the form of drawings of varied shapes, but always **surrounded by a circle**. They are specialised devices designed for specific purposes, typically to **control access** to dangerous knowledge, or to accompany the **initiation of the members** of a dynasty of magicians.
 
@@ -43,7 +43,7 @@ Note that only the person who drew a pentacle or a seal can easily **revoke** it
 
 You can easily **reactivate an existing seal**, alone, by **censing it** (one circuit is enough) and then proclaiming the invocation **"O magic seal, awaken and hear my voice"**. The seal should light up shortly afterwards, a sign that it is now active. This operation can be entirely delegated to other {% symbol "initiates" for "ritualist_kind_name" %}.
 
-A **canonical pentacle** can be activated through the same process, but **beware**, **at least 4 initiates** must perform the ritual, as it requires a great deal of spiritual energy. The invocation is in this case, obviously, **"O canonical pentacle, awaken and hear my voice"**. {% xfact "penatacle_activation_requires_4_ritualists" %}
+A **canonical pentacle** can be activated through the same process, but **beware**, **at least 4 initiates** must perform the ritual, as it requires a great deal of spiritual energy. The invocation is in this case, obviously, **"O canonical pentacle, awaken and hear my voice"**. {% xfact "pentacle_activation_requires_4_ritualists" %}
 
 Note that these drawings deactivate by themselves after a (very long) time without use.
 
