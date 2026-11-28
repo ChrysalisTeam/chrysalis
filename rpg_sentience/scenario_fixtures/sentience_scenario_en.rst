@@ -1,6 +1,10 @@
 Chrysalis: Sentience - The Alchemist Is Dead
 ##############################################
 
+.. note::
+
+   This manual was translated from French. Some translation errors may remain,
+   and some media (images, documents, audio recordings, props...) may still be untranslated.
 
 **Common abilities of the "sapient" animals:**
 
