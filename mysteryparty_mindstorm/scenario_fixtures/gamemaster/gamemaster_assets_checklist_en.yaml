@@ -222,7 +222,7 @@
   -
     - "5 medical reports from the central hospice and the medical laboratory {% xitem 'loyd_georges_health_reports' is provided %}"
     - "3 letters of correspondence between Shark and his sister"
-    - "Letter from the Sabarim Gazette and ivory object for Cynthia (in a velvet sheath; the word hidden in the ivory object is the French \"sanctuaire\", GM accepts \"sanctuary\")"  # to manipulate the Akarith Purifiers of Sabarim
+    - "Letter from the Sabarim Gazette and ivory object for Cynthia (in a velvet sheath; the password hidden in the ivory object is always the French word \"sanctuaire\", whatever the game language)"  # to manipulate the Akarith Purifiers of Sabarim
     - "Akarith fanatic's sabre"
     - "Akarith fanatic's Nerf gun (with laser)"
     - "Kitten photo frame"  # clue to LG's first pet (a cat), displayed in the hall at 1:00 via Alphonse if not already requested
