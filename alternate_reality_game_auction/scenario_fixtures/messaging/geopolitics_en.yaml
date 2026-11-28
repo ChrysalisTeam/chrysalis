@@ -4,7 +4,7 @@ messaging:
     manual_messages_templates:
 
 
-        -   id: "pangea_geopolitics_accounce"
+        -   id: "pangea_geopolitics_announce"
             gamemaster_hints: "Announcement of the series of artworks revealing the important figures of Pangea."
             categories: ["universe"]
             sender_email: contact@sabarim-gazette.pg

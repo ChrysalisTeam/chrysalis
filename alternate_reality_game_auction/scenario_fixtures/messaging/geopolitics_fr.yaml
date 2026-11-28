@@ -4,7 +4,7 @@ messaging:
     manual_messages_templates:
 
 
-        -   id: "pangea_geopolitics_accounce"
+        -   id: "pangea_geopolitics_announce"
             gamemaster_hints: "Annonce de la série d'artworks dévoilant les personnages importants de Pangéa."
             categories: ["universe"]
             sender_email: contact@sabarim-gazette.pg
