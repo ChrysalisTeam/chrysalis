@@ -121,7 +121,8 @@ def iter_english_files(paths):
             yield path
             continue
         for dirpath, dirnames, filenames in os.walk(path):
-            dirnames[:] = sorted(d for d in dirnames if d not in EXCLUDED_DIRS)
+            # Draft folders are named "___*", like the ones ignored by git and by make.py
+            dirnames[:] = sorted(d for d in dirnames if d not in EXCLUDED_DIRS and not d.startswith("___"))
             for filename in sorted(filenames):
                 stem, extension = os.path.splitext(filename)
                 if stem.endswith("_en") and extension.lower() in TEXT_EXTENSIONS + OPENDOCUMENT_EXTENSIONS:
