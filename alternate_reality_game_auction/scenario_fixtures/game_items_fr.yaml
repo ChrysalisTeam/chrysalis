@@ -60,7 +60,7 @@ game_items:
 
     3_green_tourmalines:
         is_gem: True
-        total_price: 114  # 38¤ per unit
+        total_price: 117  # 39¤ per unit
         num_items: 3
         auction: "2-A"
         image: "3_green_tourmalines.jpg"

@@ -859,7 +859,7 @@ static_pages:
         categories: "content"
         content: |
 
-          Veuillez entrer ci-dessous la réponse à la question secrète de votre compte, ainsi qu'un email de secours sur lequel nous vous renverrons votre mot de passe.
+          Veuillez entrer ci-dessous la réponse à la question secrète de votre compte, ainsi qu'une adresse email existante du jeu (par exemple se terminant par @anthropia.pg) sur laquelle nous vous renverrons votre mot de passe.
 
           [BR]
 
