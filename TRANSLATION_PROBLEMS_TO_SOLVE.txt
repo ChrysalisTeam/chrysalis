@@ -7,9 +7,9 @@ TRANSLATION ISSUES TO SOLVE (FR -> EN)
 #  1. Archives - Whispering Box: record an English MP3 of the Blowtorch charade (EN clue ODT p159-163), next to
 #     mysteryparty_archives/audio/Vocal enigmas/treasure_enigma_charade_by_meredice_for_octave.mp3
 #     (in English, the torn animal book is now mere decoration).
-#  2. Archives - cipher images: the Thief's ogham memo is now re-encoded in English (DONE); still French, optionally: the
-#     "useless well" hieroglyphs (PUITS INUTILE) and the
-#     Anthropologist's seven polychromatic/anaglyph messages (GRIMOIRE TRACEUR, DOMAINE INTERDIT...).
+#  2. Archives - cipher images: the Thief's ogham memo, the "useless well" hieroglyphs and the hologram pyramid hieroglyphs are now
+#     re-encoded in English (DONE); still French: the Anthropologist's seven polychromatic/anaglyph messages
+#     (GRIMOIRE TRACEUR, DOMAINE INTERDIT...).
 #  3. Archives - anamorphosis enigma: re-edit the picture with an English caption ("For the day I forget it..."),
 #     or accept the French one.
 #  4. Mindstorm - cipher images: produce English-encoded hieroglyphs/runes/symbols pictures for
@@ -60,7 +60,7 @@ Archives (mysteryparty_archives/scenario_fixtures/)
   => PARTLY DONE: these notes are also gathered in miscellaneous/enigma_solutions_en.rst, with the hologram pyramid message LEG ORACLE
      (French "legs" = bequest: "the Oracle's bequest") and the anamorphosis caption.
   => DONE: the ogham memo picture of ingame_clues_archives_en.odt now spells ASTROLABE / CARRY ME OVER THERE (V drawn as F, Y as I: the decipherer table has neither; GM comment p336, enigma_solutions_en.rst and checklist updated). The generator is not kept in the repo; glyph table = B L N F S, H D T C Q, A O U E I, M G P Z R.
-  => !!!!!! BLOCKED ON AUTHOR !!!!!!: optionally re-encode the useless-well hieroglyph sign in English (needs the hieroglyph alphabet)
+  => DONE: the useless-well hieroglyphs now spell USELESS WELL and the hologram pyramid ones ORACLE LEGACY (glyphs cut from the "Ancient Egypt Hieroglyphics" decipherer sheet of the ODT, so they match what the players hold; GM comment and enigma_solutions_en.rst updated).
 
 - Clue ODT polychromatic pictures of the Anthropologist's Mystic Reminiscences (GM comments "Tracker Grimoire" ... "Thanatologue"):
   the seven pictures are the same in both ODTs, so they spell French words in English (GRIMOIRE TRACEUR, DOMAINE INTERDIT, GRIMOIRE
