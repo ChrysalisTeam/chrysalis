@@ -2594,7 +2594,10 @@ Mystery Party: Mindstorm (L'Affaire Loyd Georges)
      - Tavern; verbatim.
    * - Nalavut / nalavutien
      - Nalavut / Nalavutian
-     - Country; NOT "Navalut".
+     - Country; NOT "Navalut" nor "Nalavuth".
+   * - Kitiika
+     - Kitiika
+     - Small Nalavutian town (Mindstorm portal news); NOT "Kittiiika".
    * - navire-sondeur
      - survey ship
      - Hydroland lore.

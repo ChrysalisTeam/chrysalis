@@ -476,16 +476,16 @@ character_properties:
         permissions: []
         account: 500
         extra_goods: ""
-        secret_question: None
-        secret_answer: None
+        secret_question: null
+        secret_answer: null
 
     loyd.georges:
         permissions: ["access_house_locking"]  # ONLY for him
         account: 400
 
     emilos.loakim:
-        secret_question: None
-        secret_answer: None
+        secret_question: null
+        secret_answer: null
 
 
 
@@ -890,7 +890,7 @@ audio_messages:
               Brèves Internationales (Nalavut, Midolie et Sabarim)
          "text": >-
               \audio=play="jingle_chimes_006";volume=100\ \pau=10\ \vce=speaker=Claire\ Grande animation
-              dans la petite ville de Kittiiika, où les chefs nalavuthiens se rassembleront d'ici quelques jours, pour
+              dans la petite ville de Kitiika, où les chefs nalavutiens se rassembleront d'ici quelques jours, pour
               l'assemblée générale de début de siècle. Notre envoyée spéciale, Sinnnthia Looaakim,
               couvrira ce grand événement.
               \audio=play="jingle_chimes_004";\
@@ -1039,7 +1039,7 @@ audio_messages:
              Découverte scientifique majeure au Nalavut
          "text": >-
              \audio=mix="new_loud_strings_intro_013";volume=100\ \pau=4000\ \pau=4000\ \vce=speaker=Antoine\
-             L'université d'Ohmrh, au Nalavuth, a divulgué le résultat de ses recherches sur la relation entre énergie et matière.
+             L'université d'Ohmrh, au Nalavut, a divulgué le résultat de ses recherches sur la relation entre énergie et matière.
              Une seule formule suffirait à en rendre compte : E = MC2.
              Si ces travaux sont confirmés, c'est à coup sûr une révolution scientifique qui est en marche.
              L'université d'Alifir, qui travaillait aussi sur cette thématique, n'a fait aucun commentaire pour l'instant.

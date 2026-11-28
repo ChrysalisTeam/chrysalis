@@ -476,16 +476,16 @@ character_properties:
         permissions: []
         account: 500
         extra_goods: ""
-        secret_question: None
-        secret_answer: None
+        secret_question: null
+        secret_answer: null
 
     loyd.georges:
         permissions: ["access_house_locking"]  # ONLY for him
         account: 400
 
     emilos.loakim:
-        secret_question: None
-        secret_answer: None
+        secret_question: null
+        secret_answer: null
 
 
 
