@@ -18,7 +18,13 @@ import sys
 import yaml
 
 THIS_DIR = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_ROOT = os.path.join(THIS_DIR, "..", "..", "alternate_reality_game_auction", "scenario_fixtures")
+REPO_ROOT = os.path.join(THIS_DIR, "..", "..")
+DEFAULT_ROOT = os.path.join(REPO_ROOT, "alternate_reality_game_auction", "scenario_fixtures")
+# Checked by default too: Mindstorm's overrides are deep-merged over the Auction fixtures (same portal format)
+DEFAULT_PATHS = [
+    DEFAULT_ROOT,
+    os.path.join(REPO_ROOT, "mysteryparty_mindstorm", "scenario_fixtures", "anthropia_portal_game_data_overrides_fr.yaml"),
+]
 
 # lists of free texts, whose length may differ between languages (eg. encyclopedia keywords and their FR variants)
 FREE_LENGTH_LIST_KEYS = {"keywords"}
@@ -30,7 +36,9 @@ TRANSLATABLE_IDENTIFIER_KEYS = {"secret_answer"}
 IDENTIFIER_REGEX = re.compile(r"""^(
     \S+@\S+                                       # email
   | \S*\.(png|jpe?g|gif|mp3|ogg|wav|mp4|webm|flv|pdf|svg|txt|aiml|yaml|html?)  # file path
-  | \S*/\S*                                       # path or url
+  | \S*\.\S*/\S*                                # path or url (with a dot, so that "et/ou" or "1/2" can be translated)
+  | \S*/\S*\.\w+                                # path with a file extension
+  | (\.{0,2}/|[a-z]:/)\S+                         # absolute or relative path
   | [a-z0-9]+(_[a-z0-9]+)+                        # snake_case identifier
   | https?://\S+
 )$""", re.VERBOSE | re.IGNORECASE)
@@ -143,7 +151,11 @@ def find_french_fixtures(entries):
     result = []
     for entry in entries:
         if os.path.isdir(entry):
-            result.extend(sorted(glob.glob(os.path.join(entry, "**", "*_fr.yaml"), recursive=True)))
+            french_files = set(glob.glob(os.path.join(entry, "**", "*_fr.yaml"), recursive=True))
+            # English fixtures without French twin must be reported too
+            french_files.update(re.sub(r"_en\.yaml$", "_fr.yaml", en_file)
+                                for en_file in glob.glob(os.path.join(entry, "**", "*_en.yaml"), recursive=True))
+            result.extend(sorted(french_files))
         else:
             result.append(entry if entry.endswith("_fr.yaml") else re.sub(r"(_en)?\.yaml$", "_fr.yaml", entry))
     return result
@@ -152,9 +164,10 @@ def find_french_fixtures(entries):
 def check_fixture(fr_file, show_warnings):
     en_file = fr_file[:-len("_fr.yaml")] + "_en.yaml"
     name = os.path.relpath(en_file, os.path.join(THIS_DIR, "..", ".."))
-    if not os.path.exists(en_file):
-        print("MISSING %s" % name)
-        return False
+    for twin_file in (fr_file, en_file):
+        if not os.path.exists(twin_file):
+            print("MISSING %s" % os.path.relpath(twin_file, os.path.join(THIS_DIR, "..", "..")))
+            return False
     errors, warnings = [], []
     try:
         compare_trees(load_yaml(fr_file), load_yaml(en_file), [], errors, warnings)
@@ -172,7 +185,9 @@ def check_fixture(fr_file, show_warnings):
 def main():
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("paths", nargs="*", default=[DEFAULT_ROOT], help="French or English fixture files, or folders")
+    parser.add_argument("paths", nargs="*", default=DEFAULT_PATHS,
+                        help="French or English fixture files, or folders (default: Auction fixtures and "
+                             "Mindstorm portal overrides)")
     parser.add_argument("--no-warnings", action="store_true", help="hide warnings about possibly untranslated texts")
     args = parser.parse_args()
 
