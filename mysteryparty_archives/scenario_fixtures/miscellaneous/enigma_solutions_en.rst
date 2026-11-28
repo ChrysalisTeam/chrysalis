@@ -15,14 +15,14 @@ The order of the symbols does not matter.
 
 **Messages of the Anthropologist's Mystic Reminiscences:**
 
-Read through the coloured glasses, the polychromatic (and anaglyph) codes give the following words. *These pictures are the same as in the French version of the game, so they spell French words, given here with their English meaning: when the Anthropologist deciphers one, tell them its meaning.*
+Read through the coloured glasses, the polychromatic (and anaglyph) codes give the following words. *The five pictures of the English clue ODT were regenerated in English (red-filter and cyan-filter versions as in the French game); the "Death to the impure" and "Thanatologue" pictures are not in the clue ODT and may still be French.*
 
-- "Tracker Grimoire" message: GRIMOIRE TRACEUR = TRACKER GRIMOIRE (associated caption, in Fraktur gothic font: "serrure vortex abyssal" = "abyssal vortex lock")
-- "Forbidden Domain" message: DOMAINE INTERDIT = FORBIDDEN DOMAIN
-- "Singing Grimoire" message: GRIMOIRE CHANTANT = SINGING GRIMOIRE
-- "Dynastic Initiation" message: INITIATION DYNASTIQUE = DYNASTIC INITIATION
-- "Spiritual Orb" message: ORBE SPIRITUEL = SPIRITUAL ORB
-- "Death to the impure" message, before the Magus's tomb: MORT AUX IMPURS = DEATH TO THE IMPURE
+- "Tracker Grimoire" message: TRACKER GRIMOIRE (French version: GRIMOIRE TRACEUR; associated caption, in Fraktur gothic font: "serrure vortex abyssal" = "abyssal vortex lock", still French)
+- "Forbidden Domain" message: FORBIDDEN DOMAIN (French: DOMAINE INTERDIT)
+- "Singing Grimoire" message: SINGING GRIMOIRE (French: GRIMOIRE CHANTANT)
+- "Dynastic Initiation" message: DYNASTIC INITIATION (French: INITIATION DYNASTIQUE)
+- "Spiritual Orb" message: SPIRITUAL ORB (French: ORBE SPIRITUEL)
+- "Death to the impure" message, before the Magus's tomb: DEATH TO THE IMPURE (French: MORT AUX IMPURS)
 - "Thanatologue" message: THANATOLOGUE
 
 **Other pictures with a hidden text:**
