@@ -9,18 +9,11 @@ Status was established by commit subjects and by grepping the current sources; O
 Entries marked "unverified" could not be checked that way and may already be fixed.
 Paths are relative to the game folder's scenario_fixtures/ unless stated; {fr,en} = both language twins.
 
-Remaining: 12 findings + 5 open decisions.
+Remaining: 9 findings (all partly or fully unverified, or not started) + 5 open decisions.
 
 ----------------------------------------------------------------------------------------------------
 MINOR
 ----------------------------------------------------------------------------------------------------
-
-[A-08] EN encyclopedia renames the Egyptian-like gods, breaking the naming clue   (CONFIRMED, still present)
-  File: alternate_reality_game_auction/scenario_fixtures/encyclopedia/midolian_and_yodic_subjects_en.yaml:270-293
-    (Set, Wepwawet, Khnum, Apedemak, Montu, Sokar; FR Seth, Oupaout, Khnoum, Apademak, Montou, Sokaris) vs
-    messaging/main_npcs_exchanges_en.yaml:22 ("Seth, for instance - to keep to the same naming scheme");
-    glossary (~l.2631) keeps "Oupaout".
-  Fix: use "Seth" and "Oupaout" (optionally all FR spellings) in EN.
 
 [M-17] FR intercepted letter 1/3 says the opposite of EN   (unverified: ODT)
   File: mysteryparty_mindstorm/scenario_fixtures/documents/ingame_clues_mindstorm_{fr,en}.odt p595
@@ -58,33 +51,20 @@ TRIVIAL
     "solutionise"/"solutionate"; ODT p143 cod-gratin thyme missing from the ingredient list; "Uranium 234" (FR) vs
     "Uranium-234" (EN) in players/waden/waden_previous_days_{fr,en}.rst:24,34.
 
-[M-21] Config/data nits   (STILL PRESENT)
-  - gamemaster/gamemaster_assets_checklist_{fr,en}.yaml:19 stale comment "KEEP IN SYNC WITH email_attachments ZODB
-    overrides" (attachments now in configuration.yaml email_generation).
-  - anthropia_portal_game_data_overrides_{fr,en}.yaml: "secret_question: None" (2 occurrences per file) is the YAML
-    string "None", not null (storygen_hooks normalization only replaces Python None).
+[M-21] Config/data nits   (only the unverified point is left)
   - unverified: Cynthia's cryptorunes, Obsidian's lexicon, Amethyst's stolen letter are not in email_generation
     (probably physical props: add a comment).
 
-[M-22] Name drift in the Mindstorm portal overrides   (partly fixed; remaining)
-  File: mysteryparty_mindstorm/scenario_fixtures/anthropia_portal_game_data_overrides_fr.yaml :893 "Kittiiika" vs EN
-    "Kitiika"; :1042 (and others) "Nalavuth" / "nalavuthiens" vs glossary "Nalavut".
-  Fix: align with the glossary; add a Kitiika glossary row.
-
-[A-19] Typo group   (only the message id was confirmed in the live fixtures; the other typos were in ___ drafts or fixed)
-  - alternate_reality_game_auction/scenario_fixtures/messaging/geopolitics_{fr,en}.yaml:7 id "pangea_geopolitics_accounce".
+[A-19] Typo group   (the typos found in the live fixtures are fixed; what is left is unverified)
   - unverified: id "telephone switchboard_instructions" with a space (messaging/player_instructions_* ~:465);
     LG motto "noblesse et fantaisie" (first_contacts) vs "Noblesse, science, arts et fantaisie" (encyclopedia).
 
 [C-11] Fact-tag attributions   (partly confirmed)
-  File: mysteryparty_cromlech/scenario_fixtures/characters/museum_curator_{fr,en}.rst:31 fact name typo "il ya"
-    (STILL PRESENT; also in the EN twin); unverified: :47 (curator should be "as author"), student_reporter :13
+  File: unverified (the "il ya" typo is fixed): museum_curator_{fr,en}.rst :47 (curator should be "as author"), student_reporter :13
     (reporter should be author), druid_spectre :22 knows the fact but is not tagged.
-  Fix: "il y a" in both languages; add "as author" / tag the druid.
+  Fix: add "as author" / tag the druid.
 
 [AR-18] Grouped trivia   (partly confirmed)
-  - mysteryparty_archives/scenario_fixtures/players/diakon_invoker_role_fr.rst: fact keys "penatacle_activation_requires_4_ritualists"
-    (:46) and "pentacle_is_not_harmful_oustide_rituals" (:36) are misspelled (STILL PRESENT; rename in all users).
   - unverified: curare arrow vs blowpipe dart (avatar_druid_sheet :41); "pots-gigognes" / "Boites-gigognes" /
     "mini-coffrets" naming; "flechettes" accent (checklist_fr :215); "qu'ils n'ont pas brule" -> "qu'elles"
     (complement_for_spies_fr :17); FR hook title "Univers et Regles du Jeu " trailing space (storygen_hooks.py:22);
