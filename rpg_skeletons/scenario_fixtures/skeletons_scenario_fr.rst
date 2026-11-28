@@ -2,22 +2,6 @@ CARCASSES
 ############
 
 
-Bataille
-===============
-
-Les personnages ont 100 points de vie chacun.
-Initiative par jet de Dé6 si besoin.
-Réactions à une attaque : esquiver, bloquer, contre-attaquer (dangereux)
-
-Système de jeu très simple :
-
-- Toute action incertaine (attaque, esquive, crochetage, tir de baliste, sortilège, vision lointaine...) se résout par 1 Dé6, réussi s'il atteint une difficulté fixée par le MJ suivant la situation (de 2 pour une action facile à 6 pour une action quasi impossible) ; un "1" (échec critique) n'est vraiment dangereux que sur des actions risquées.
-- Une attaque réussie inflige 10 à 30 points de dégâts selon l'arme (10 : poing, dague ; 20 : hache, sabre, flèche, carreau d'arbalète ; 30 : hachoir de CONRAD, trait de baliste, sortilège du gantelet de GAMMA) ; une esquive ou un blocage réussi annule l'attaque ; une contre-attaque réussie annule l'attaque et touche l'agresseur, mais une contre-attaque ratée fait subir le double des dégâts.
-- Adversaires typiques : chevalier, archer, barde ou marchand 40 PV ; porteur d'épée à deux mains ou hussard ailé 60 PV ; nain ivre mort 10 PV ; le diacre (un prêtre redoutable contre les morts-vivants) 60 PV, et ses prières de bannissement infligent 30 points à chaque carcasse qui l'approche.
-- Les abominations ont 150 PV (CONRAD 200), et cicatrisent en se nourrissant.
-- À 0 PV, un vivant est hors de combat ; une carcasse s'effondre en un tas d'os inertes, là où elle est tombée ; FOULQUES (ou tout nécromancien relié à l'arbre de vie) peut la réveiller au plus tôt quelques heures plus tard, avec ses 100 PV, mais sans souvenir du combat.
-
-
 Les personnages
 =====================
 
@@ -78,6 +62,10 @@ Le donjon est sur une petite presqu'île en hauteur, bordée par des falaises es
 Des aventuriers s'y attaquent ponctuellement, dans des buts variés.
 
 
+.. raw:: pdf
+
+   FrameBreak 100
+
 La forêt bubonique
 ---------------------
 
@@ -91,6 +79,10 @@ La forêt bubonique
 - **PANCARTES** un peu partout, clamant **Ce château et son domaine sont des propriétés privées dûment enregistrées au greffe de Kilandar. Nous n'avons ni trésor, ni maléfices secrets, ni intention de conquérir le monde. Sur vos vies, passez votre chemin.**
 - Si les carcasses dépassent le nid des rats musqués, elles se désagrègent, car trop loin de leur "arbre de vie" ; en pire cas, les rats musqués les ramènent en pièces détachées au donjon.
 
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 La garnison (à l'entrée de la presqu'île)
 -----------------------------------------------
@@ -114,6 +106,10 @@ MAGE FOULQUES :
 - Possède un long bâton de magicien, qui devient fugitivement incandescent par moments
 
 
+.. raw:: pdf
+
+   FrameBreak 100
+
 Montée de la presqu'île
 ------------------------------
 
@@ -124,6 +120,10 @@ Montée de la presqu'île
 - Il y a comme une maisonnette cylindrique posée sur le sommet de la tour, et entourée d'un petit chemin de ronde ; ses fenêtres sont fermées
 - **IMPORTANT** : une mince **fumée turquoise** s'élève d'une cheminée de la maisonnette
 
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 Salle de garde
 --------------------------
@@ -169,6 +169,10 @@ GAUBERT et HERBERT :
 - Servent de gardes du corps à la "princesse" lors des escapades en extérieur
 - Rappellent que depuis que les pancartes ont été mises un peu partout, le nombre d'attaques d'aventuriers a plutôt **doublé**
 
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 Salle du trône
 ---------------------
@@ -319,6 +323,10 @@ Jour 1
 Les carcasses se font "réveiller" en sursaut par FOULQUES, qui repart sur un âne vers le donjon. 
 Elles se font immédiatement massacrer par un groupe de chevaliers venus trop rapidement à cheval.
 
+.. raw:: pdf
+
+   FrameBreak 100
+
 Jour 2
 ----------
 
@@ -328,6 +336,10 @@ Jour 2
 - Un rat musqué arrive, avec un parchemin : "1 épée à deux mains, un archer, et un diacre"
 - Ces 3 assaillants arrivent quelques minutes plus tard
 - Défaite quasiment inévitable des carcasses, surtout à cause du diacre
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 Jour 3 - matin
 ---------------------
@@ -415,6 +427,10 @@ Dans la salle du trône :
   - Soudain, 5 sons d'olifant : attaque gravissime, c'est le branle-bas de combat !
 
 
+.. raw:: pdf
+
+   FrameBreak 100
+
 Jour 3 - soir
 ---------------------
 
@@ -427,6 +443,10 @@ Jour 3 - soir
 - FOULQUES tente un nouveau sortilège, avec son bâton incandescent toujours, quand les mercenaires approchent : **Tornade**, qui a peu de chances de succès ; puis il redescend en salle du trône ; si la poudre noire est dans la maisonnette, il comptait l'y faire exploser pendant cette attaque, mais n'ose pas tant que les carcasses et les abominations la défendent
 - En pire cas, les hussards arrivent à neutraliser les défenses hautes, et à entrer dans la maisonnette ; CONRAD escalade alors la tour par l'extérieur, ouvre de force la maisonnette, et fait la peau aux hussards
 
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 Jour 3 - nuit tombée
 ---------------------
@@ -534,6 +554,10 @@ Les confidences avinées de Winkle sur la chevalière royale ont fait le tour de
 - Le **conseil de régence** de Listenbourg, qui cherche les lointains cousins du roi défunt, a envoyé l'armée royale : d'abord le campement d'observation de la colline, puis le **détachement aux canons** de la nuit du Jour 3. Officiellement, il vient éradiquer la "secte d'invocateurs" dont parle la presse ; en réalité, il veut récupérer la chevalière, et son éventuel porteur de sang royal. Ses officiers sont donc prêts à négocier, si on leur présente une héritière.
 - Les **cinq hussards ailés** sont les mercenaires d'un des nobliaux qui revendiquent le trône : il veut s'emparer de la chevalière avant l'armée, pour appuyer sa prétention (ou la faire disparaître).
 
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 Chronologie
 -------------------------------

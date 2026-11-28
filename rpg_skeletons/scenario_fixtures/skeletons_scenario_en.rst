@@ -6,22 +6,6 @@ CARCASSES
    This manual was translated from French. Some translation errors may remain,
    and some media (images, documents, audio recordings, props...) may still be untranslated.
 
-Combat
-===============
-
-Each character has 100 hit points.
-Initiative by a D6 roll if needed.
-Reactions to an attack: dodge, block, counter-attack (dangerous)
-
-Very simple game system:
-
-- Any uncertain action (attack, dodge, lock-picking, ballista shot, spell, far sight...) is resolved by 1 D6 roll, which succeeds if it reaches a difficulty set by the GM depending on the situation (from 2 for an easy action to 6 for an almost impossible one); a "1" (critical failure) is only really dangerous on risky actions.
-- A successful attack deals 10 to 30 points of damage depending on the weapon (10: fist, dagger; 20: axe, sabre, arrow, crossbow bolt; 30: CONRAD's cleaver, ballista bolt, spell of GAMMA's gauntlet); a successful dodge or block cancels the attack; a successful counter-attack cancels the attack and hits the attacker, but a failed counter-attack inflicts double damage on the one who tried it.
-- Typical opponents: knight, archer, bard or merchant 40 HP; two-handed swordsman or winged hussar 60 HP; blind-drunk dwarf 10 HP; the Diakon (a priest who is deadly against the undead) 60 HP, and his banishing prayers deal 30 points to every carcass that comes near him.
-- The abominations have 150 HP (CONRAD 200), and heal by feeding.
-- At 0 HP, a living being is out of the fight; a carcass collapses into a heap of lifeless bones, where it fell; Foulques (or any necromancer bound to the tree of life) can wake it again a few hours later at the earliest, with its 100 HP, but with no memory of the fight.
-
-
 The characters
 =====================
 
@@ -82,6 +66,10 @@ The keep stands on a small, high peninsula, bordered by steep cliffs, on a lake 
 Adventurers attack it from time to time, for various purposes.
 
 
+.. raw:: pdf
+
+   FrameBreak 100
+
 The Bubonic Forest
 ---------------------
 
@@ -95,6 +83,10 @@ The Bubonic Forest
 - **SIGNS** all over the place, proclaiming **This castle and its estate are private property, duly registered at the Kilandar registry. We have no treasure, no secret curses, and no intention of conquering the world. On your lives, go your way.**
 - If the carcasses go beyond the muskrat nest, they fall apart, being too far from their "tree of life"; in the worst case, the muskrats bring them back to the keep as spare parts.
 
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 The garrison (at the entrance of the peninsula)
 -----------------------------------------------
@@ -118,6 +110,10 @@ Magus Foulques:
 - Owns a long wizard's staff, which fleetingly glows white-hot at times
 
 
+.. raw:: pdf
+
+   FrameBreak 100
+
 Climb up the peninsula
 ------------------------------
 
@@ -128,6 +124,10 @@ Climb up the peninsula
 - There is a sort of cylindrical cottage perched on top of the tower, surrounded by a small wall-walk; its windows are shut
 - **IMPORTANT**: a thin **turquoise smoke** rises from a chimney of the cottage
 
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 Guardroom
 --------------------------
@@ -173,6 +173,10 @@ GAUBERT and HERBERT:
 - Serve as bodyguards to the "princess" on her outings
 - Point out that since the signs were put up all over the place, the number of adventurer attacks has rather **doubled**
 
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 Throne room
 ---------------------
@@ -323,6 +327,10 @@ Day 1
 The carcasses are startled "awake" by Foulques, who heads back to the keep on a donkey.
 They are immediately slaughtered by a group of knights who arrived too fast on horseback.
 
+.. raw:: pdf
+
+   FrameBreak 100
+
 Day 2
 ----------
 
@@ -332,6 +340,10 @@ Day 2
 - A muskrat arrives, with a parchment: "1 two-handed sword, an archer, and a Diakon"
 - These 3 attackers arrive a few minutes later
 - Almost inevitable defeat of the carcasses, mainly because of the Diakon
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 Day 3 - morning
 ---------------------
@@ -419,6 +431,10 @@ In the throne room:
   - Suddenly, 5 oliphant blasts: an extremely serious attack, all hands to battle stations!
 
 
+.. raw:: pdf
+
+   FrameBreak 100
+
 Day 3 - evening
 ---------------------
 
@@ -431,6 +447,10 @@ Day 3 - evening
 - Foulques attempts a new spell, still with his white-hot staff, as the mercenaries approach: **Tornado**, which has little chance of success; then he goes back down to the throne room; if the black powder is in the cottage, he meant to blow it up during this attack, but does not dare as long as the carcasses and the abominations are defending it
 - In the worst case, the hussars manage to neutralise the upper defences, and to get into the cottage; CONRAD then climbs the tower from the outside, forces the cottage open, and does the hussars in
 
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 Day 3 - nightfall
 ---------------------
@@ -538,6 +558,10 @@ Winkle's drunken confidences about the royal signet ring have spread through the
 - The **regency council** of Listenbourg, which is looking for the late king's distant cousins, has sent the royal army: first the observation camp on the hill, then the **detachment with cannons** of the night of Day 3. Officially, it comes to eradicate the "sect of summoners" the newspapers talk about; in reality, it wants to recover the signet ring, and whoever of royal blood might wear it. Its officers are therefore ready to negotiate, if an heir is presented to them.
 - The **five winged hussars** are the mercenaries of one of the petty nobles who claim the throne: he wants to seize the signet ring before the army does, to back up his claim (or to make it disappear).
 
+
+.. raw:: pdf
+
+   FrameBreak 100
 
 Timeline
 -------------------------------
