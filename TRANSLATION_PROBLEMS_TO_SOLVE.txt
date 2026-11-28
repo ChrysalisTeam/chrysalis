@@ -11,8 +11,7 @@ TRANSLATION ISSUES TO SOLVE (FR -> EN)
 #     Same for the whispered briefcase code: venture_prins_common_family_chest_code_en.mp3 ("For the family chest, use the code 625-993", draft, to re-record as a whisper)
 #  2. Archives - cipher images: the Thief's ogham memo, the "useless well" and hologram pyramid hieroglyphs and five polychromatic
 #     messages (Tracker Grimoire, Forbidden Domain, Singing Grimoire, Dynastic Initiation, Spiritual Orb) are now in English (DONE).
-#     Remaining French: the "Death to the impure" / "Thanatologue" pictures if any exist outside the clue ODT, the Fraktur caption
-#     "serrure vortex abyssal", and the spare file additional_polychromatographs.odt (not language-specific).
+#     Remaining French: the "Death to the impure" / "Thanatologue" pictures if any exist outside the clue ODT, the spare file additional_polychromatographs.odt (not language-specific).
 #  3. Archives - anamorphosis enigma: re-edit the picture with an English caption ("For the day I forget it..."),
 #     or accept the French one.
 #  4. Mindstorm - cipher images and ivory prop: DONE (the pictures are English; the ivory prop keeps the French password on purpose).
@@ -64,9 +63,10 @@ Archives (mysteryparty_archives/scenario_fixtures/)
 
 - Clue ODT polychromatic pictures of the Anthropologist's Mystic Reminiscences (GM comments "Tracker Grimoire" ... "Thanatologue"):
   the seven pictures are the same in both ODTs, so they spell French words in English (GRIMOIRE TRACEUR, DOMAINE INTERDIT, GRIMOIRE
-  CHANTANT, INITIATION DYNASTIQUE, ORBE SPIRITUEL, MORT AUX IMPURS, THANATOLOGUE), as does the Fraktur caption "serrure vortex abyssal".
+  CHANTANT, INITIATION DYNASTIQUE, ORBE SPIRITUEL, MORT AUX IMPURS, THANATOLOGUE).
   => PARTLY DONE: the French words and their English meaning are listed for the GM in miscellaneous/enigma_solutions_en.rst.
-  => DONE (this commit): the five polychromatic pictures of ingame_clues_archives_en.odt were regenerated in English with the S'CAPE polychromacryptographe (Fruktur font, red filter for Tracker Grimoire / Forbidden Domain / Dynastic Initiation, cyan filter for Singing Grimoire / Spiritual Orb, as in the French pictures); GM list updated in enigma_solutions_en.rst. Not redone: the spare additional_polychromatographs.odt, the Fraktur caption "serrure vortex abyssal", and any Death-to-the-impure / Thanatologue picture outside the clue ODT.
+  => DONE (this commit): the five polychromatic pictures of ingame_clues_archives_en.odt were regenerated in English with the S'CAPE polychromacryptographe (Fruktur font, red filter for Tracker Grimoire / Forbidden Domain / Dynastic Initiation, cyan filter for Singing Grimoire / Spiritual Orb, as in the French pictures); GM list updated in enigma_solutions_en.rst. Not redone: the spare additional_polychromatographs.odt and any Death-to-the-impure / Thanatologue picture outside the clue ODT.
+  => Fraktur caption "serrure vortex abyssal": NOT a picture, only a GM instruction in the clue ODT comment ("In Fraktur font: ...", i.e. the Fruktur font of the tool); the English ODT comment already says "abyssal vortex lock" and enigma_solutions_en.rst now gives both wordings. Nothing French is left in the clue ODT for it.
   => NOTE: the site announces S'CAPE dissolved on 2026-10-30 and is only kept as archives, so keep the generated PNGs.
 
 - maupertuis_father_chest_code_anamorphosis_enigma (clue ODT, docs/build_archives_pdfs.py:250): the caption "Pour le jour où je

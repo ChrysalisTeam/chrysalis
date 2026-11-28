@@ -17,7 +17,7 @@ The order of the symbols does not matter.
 
 Read through the coloured glasses, the polychromatic (and anaglyph) codes give the following words. *The five pictures of the English clue ODT were regenerated in English (red-filter and cyan-filter versions as in the French game); the "Death to the impure" and "Thanatologue" pictures are not in the clue ODT and may still be French.*
 
-- "Tracker Grimoire" message: TRACKER GRIMOIRE (French version: GRIMOIRE TRACEUR; associated caption, in Fraktur gothic font: "serrure vortex abyssal" = "abyssal vortex lock", still French)
+- "Tracker Grimoire" message: TRACKER GRIMOIRE (French version: GRIMOIRE TRACEUR; associated caption, to be written in Fraktur gothic font: "abyssal vortex lock", French: "serrure vortex abyssal")
 - "Forbidden Domain" message: FORBIDDEN DOMAIN (French: DOMAINE INTERDIT)
 - "Singing Grimoire" message: SINGING GRIMOIRE (French: GRIMOIRE CHANTANT)
 - "Dynastic Initiation" message: DYNASTIC INITIATION (French: INITIATION DYNASTIQUE)
