@@ -29,5 +29,5 @@ Read through the coloured glasses, the polychromatic (and anaglyph) codes give t
 
 - Hologram pyramid (hieroglyphs): LEG ORACLE = "the Oracle's bequest" (French "legs" means "bequest")
 - Small copper well (hieroglyphs): PUITS INUTILE = USELESS WELL
-- Thief's memo (ogham): ASTROLABE TRANSPORTE MOI LA BAS = "Astrolabe, carry me over there" (accept the English formula)
+- Thief's memo (ogham): ASTROLABE CARRY ME OVER THERE = "Astrolabe, carry me over there" (English picture; V is written with the F sign and Y with the I sign, as the decipherer table has neither)
 - Anamorphic picture of the code {% symbol "723" for "maupertuis_father_thanatologue_chest_code" %}: caption "Pour le jour où je l'oublierai..." = "For the day I forget it..."

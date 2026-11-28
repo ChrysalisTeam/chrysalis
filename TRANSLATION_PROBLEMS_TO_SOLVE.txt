@@ -7,8 +7,8 @@ TRANSLATION ISSUES TO SOLVE (FR -> EN)
 #  1. Archives - Whispering Box: record an English MP3 of the Blowtorch charade (EN clue ODT p159-163), next to
 #     mysteryparty_archives/audio/Vocal enigmas/treasure_enigma_charade_by_meredice_for_octave.mp3
 #     (in English, the torn animal book is now mere decoration).
-#  2. Archives - cipher images: re-encode in English the Thief's ogham memo (it decodes to the French
-#     ASTROLABE TRANSPORTE MOI LA BAS) and, optionally, the "useless well" hieroglyphs (PUITS INUTILE) and the
+#  2. Archives - cipher images: the Thief's ogham memo is now re-encoded in English (DONE); still French, optionally: the
+#     "useless well" hieroglyphs (PUITS INUTILE) and the
 #     Anthropologist's seven polychromatic/anaglyph messages (GRIMOIRE TRACEUR, DOMAINE INTERDIT...).
 #  3. Archives - anamorphosis enigma: re-edit the picture with an English caption ("For the day I forget it..."),
 #     or accept the French one.
@@ -59,7 +59,8 @@ Archives (mysteryparty_archives/scenario_fixtures/)
   => PARTLY DONE (cba1e14..b794ef8): GM notes added in ingame_clues_archives_en.odt comments p336 (ogham memo = French ASTROLABE TRANSPORTE MOI LA BAS, accept the English formula) and p344 (hieroglyphs = PUITS INUTILE), and in gamemaster_assets_checklist_en.yaml:338 (Thief's wallet micro-text spells the French formula)
   => PARTLY DONE: these notes are also gathered in miscellaneous/enigma_solutions_en.rst, with the hologram pyramid message LEG ORACLE
      (French "legs" = bequest: "the Oracle's bequest") and the anamorphosis caption.
-  => !!!!!! BLOCKED ON AUTHOR !!!!!!: re-encode the ogham memo (and, optionally, the useless-well sign) pictures in English for ingame_clues_archives_en.odt
+  => DONE: the ogham memo picture of ingame_clues_archives_en.odt now spells ASTROLABE / CARRY ME OVER THERE (V drawn as F, Y as I: the decipherer table has neither; GM comment p336, enigma_solutions_en.rst and checklist updated). The generator is not kept in the repo; glyph table = B L N F S, H D T C Q, A O U E I, M G P Z R.
+  => !!!!!! BLOCKED ON AUTHOR !!!!!!: optionally re-encode the useless-well hieroglyph sign in English (needs the hieroglyph alphabet)
 
 - Clue ODT polychromatic pictures of the Anthropologist's Mystic Reminiscences (GM comments "Tracker Grimoire" ... "Thanatologue"):
   the seven pictures are the same in both ODTs, so they spell French words in English (GRIMOIRE TRACEUR, DOMAINE INTERDIT, GRIMOIRE
