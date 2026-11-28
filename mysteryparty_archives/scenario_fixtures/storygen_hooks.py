@@ -148,8 +148,8 @@ def prepare_variables(variables, *, language, jinja_env):
     all_data["murder_party_items_per_crate"] = murder_party_items_per_crate
 
     # BEWARE - sensitive data specific to a murder party game, see local.yaml.example
-    local_character_overrides = all_data.pop("_CHARACTER_OVERRIDES_")
-    local_npc_overrides = all_data.pop("_NPC_OVERRIDES_")
+    local_character_overrides = all_data.pop("_CHARACTER_OVERRIDES_", {})
+    local_npc_overrides = all_data.pop("_NPC_OVERRIDES_", {})
 
     official_names = OFFICIAL_NAMES[language]
     for names, local_overrides in [(PLAYER_NAMES, local_character_overrides), (NPC_NAMES, local_npc_overrides)]:
@@ -157,7 +157,7 @@ def prepare_variables(variables, *, language, jinja_env):
             properties = all_data.setdefault("character_properties", {}).setdefault(name, {})
             properties["official_name"] = official_names[name]
             properties.update(real_life_identity="", real_life_email="")
-            properties.update(local_overrides[name])  # Real names and emails
+            properties.update(local_overrides.get(name, {}))  # Real names and emails
 
     all_data["player_names"] = list(PLAYER_NAMES)
     all_data["npc_names"] = list(NPC_NAMES)
