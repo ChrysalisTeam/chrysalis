@@ -859,7 +859,7 @@ static_pages:
         categories: "content"
         content: |
 
-          Please enter below the answer to the secret question of your account, as well as an existing in-game email address (e.g. one ending in @anthropia.pg) to which we will send your password back.
+          Please enter below the answer to the secret question of your account, as well as an existing email address (e.g. one ending in @anthropia.pg) to which we will send your password back.
 
           [BR]
 
