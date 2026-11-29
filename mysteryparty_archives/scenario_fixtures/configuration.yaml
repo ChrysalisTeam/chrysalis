@@ -3,8 +3,7 @@
 # Add "--variable decorations=false" for printer-friendly documents (no dark background), see "variables" below.
 # Replaces the former docs/build_archives_pdfs.py. The sheets share the templates of "mysteryparty_common".
 
-"template_dirs": ["../../mysteryparty_common/scenario_fixtures"]
-
+"template_dirs": ["../../mysteryparty_common/scenario_fixtures", "../../common_assets/texts"]
 # Root variables, which can be overridden with "--variable name=value" (and are usable in the settings below)
 "variables":
   "decorations": true  # if false, decorated documents use the plain style

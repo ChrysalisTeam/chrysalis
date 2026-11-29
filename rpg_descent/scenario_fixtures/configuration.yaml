@@ -7,6 +7,9 @@
 # Validates the "descent_rpg" variable before any sheet is rendered
 "variables_hook": "storygen_hooks.check_variables"
 
+# Extra templates shared by all games (license notice of the gamemaster manual)
+"template_dirs": ["../../common_assets/texts"]
+
 "settings":
   "rst2pdf_conf_file": "../../common_assets/rst2pdf.conf"
   "rst2pdf_smart_quotes": 0

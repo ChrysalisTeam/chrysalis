@@ -2,6 +2,9 @@
 # ({lang} is replaced by the language code; sources are rendered through jinja2 like
 # every storygen sheet, but use no jinja2 constructs: plain RST content)
 
+# Extra templates shared by all games (license notice of the gamemaster manual)
+"template_dirs": ["../../common_assets/texts"]
+
 "settings":
   # Shared Chrysalis theme (paths relative to this project folder)
   "rst2pdf_conf_file": "../../common_assets/rst2pdf.conf"

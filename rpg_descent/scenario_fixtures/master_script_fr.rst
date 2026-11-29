@@ -3,7 +3,7 @@
 MANUEL du JDR CHRYSALIS:DESCENT 1.0
 ######################################
 
-    Ce scénario de jeu de rôle, et les oeuvres artistiques qu'il contient, font partie du `Projet Chrysalis <http://chrysalis-game.com>`_. Ils sont sous licence `Creative Commons : Paternité, Non-Commercial, Modification Autorisée <http://creativecommons.org/licenses/by-nc/3.0/>`_, sauf les photographies qui sont la propriété de leurs auteurs respectifs, et sont reproduites avec leur autorisation. Toutes critiques ou suggestions sont les bienvenues, en vue d'améliorer ce jeu.
+{% include "license_notice_fr.rst" %}
 
 
 .. TODO : pièges, indices, énigmes, à ajouter ici et là, selon l'expérience des joueurs (en particulier, ayant trait à la *géologie et aux concrétions ?*)

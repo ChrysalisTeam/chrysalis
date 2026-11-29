@@ -1,6 +1,9 @@
 # Single configuration for all languages, used by "pychronia-storygen <this folder> --variable lang=fr|en"
 # ({lang} is replaced by the language code; like every storygen sheet, sources are rendered by jinja2, but they use no jinja2 constructs)
 
+# Extra templates shared by all games (license notice of the gamemaster manual)
+"template_dirs": ["../../common_assets/texts"]
+
 "settings":
   "rst2pdf_conf_file": "../../common_assets/rst2pdf.conf"
   "rst2pdf_extra_args": "--stylesheets=simple_tight"

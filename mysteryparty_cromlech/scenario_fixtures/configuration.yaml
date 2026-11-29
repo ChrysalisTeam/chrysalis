@@ -3,6 +3,9 @@
 # replaced by the language code, and sheet, group and document names are English in both languages.
 
 # Hierarchical settings, can be extended/overridden at various level
+# Extra templates shared by all games (license notice of the gamemaster manual)
+"template_dirs": ["../../common_assets/texts"]
+
 "settings":
   "rst2pdf_conf_file": "themes/rst2pdf.conf"
   "docutils_conf_file": "../../common_assets/docutils.conf"

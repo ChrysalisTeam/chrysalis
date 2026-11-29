@@ -1,3 +1,7 @@
+{{ manual.gamemaster_manual.pdf_title }}
+
+{% include "license_notice_" ~ language ~ ".rst" %}
+
 {{ manual.gamemaster_manual.pdf_prefix }}
 
 {{ manual.gamemaster_manual.public_content }}

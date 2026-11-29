@@ -3,7 +3,7 @@
 GAME MASTER'S MANUAL
 ################################
 
-    This role-playing scenario, and the artistic works it contains, are part of the `Chrysalis Project <http://chrysalis-game.com>`_. They are licensed under `Creative Commons: Attribution, Non-Commercial, Derivatives Allowed <http://creativecommons.org/licenses/by-nc/3.0/>`_, except for the photographs, which are the property of their respective authors, and are reproduced with their permission. Any criticism or suggestions are welcome, with a view to improving this game.
+{% include "license_notice_en.rst" %}
 
 
 .. note::

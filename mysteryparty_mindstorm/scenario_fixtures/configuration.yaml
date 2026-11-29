@@ -10,8 +10,7 @@
 # module and the "layouts/" folder are never loaded by it. Like the Pychronia portal in Mindstorm mode, storygen
 # loads the Auction fixtures, then these overrides (see "data_files" below).
 
-"template_dirs": ["../../mysteryparty_common/scenario_fixtures"]
-
+"template_dirs": ["../../mysteryparty_common/scenario_fixtures", "../../common_assets/texts"]
 "settings":
   "rst2pdf_conf_file": "../../common_assets/rst2pdf.conf"
   "docutils_conf_file": "../../common_assets/docutils.conf"

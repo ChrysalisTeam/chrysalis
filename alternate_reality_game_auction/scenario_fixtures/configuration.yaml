@@ -2,6 +2,9 @@
 # (gamemaster_manual_<lang>.yaml is also loaded by the Pychronia game, so its texts may contain Pychronia
 # template syntax: they are only inserted as plain values by the templates of "storygen/", never rendered by jinja2)
 
+# Extra templates shared by all games (license notice of the gamemaster manual)
+"template_dirs": ["../../common_assets/texts"]
+
 "settings":
   "rst2pdf_conf_file": "../../common_assets/rst2pdf.conf"
   "docutils_conf_file": "../../common_assets/docutils.conf"
