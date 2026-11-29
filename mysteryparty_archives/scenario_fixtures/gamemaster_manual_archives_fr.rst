@@ -311,6 +311,8 @@ Ces 2 joueurs incarnent {% symbol "Bahamoot" for "god_of_diakons" %} et Béhémo
 
 Cette équipe est facultative : sans elle, le jeu se déroule normalement, et le {% symbol "Vortex Abyssal" for "link_to_demonic_space" %} reste un simple piège (voir l'orbe spirituel plus bas). Leur quête est décrite dans "Le piège psychique à démons (déchus)".
 
+Si cette équipe n'est pas jouée, aucune besace de souris n'est fournie aux diacres : barrez avant impression, dans leur fiche de faction, le paragraphe sur la besace aux **deux souriceaux gris** confiée par l'oracle (ou demandez-leur oralement de l'ignorer).
+
 {% macro dragons_group_symbols() %}
 Les déchus se présentent aux briefings comme de simples **automates**, et en jouent réellement le rôle au début de la soirée (avec les {% symbol "rubans blancs" for "automaton_symbolic_cloth" %} des automates, une démarche et une voix mécaniques).
 

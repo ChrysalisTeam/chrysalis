@@ -311,6 +311,8 @@ These 2 players embody {% symbol "Bahamoot" for "god_of_diakons" %} and Behemoth
 
 This team is optional: without it, the game unfolds normally, and the {% symbol "Abyssal Vortex" for "link_to_demonic_space" %} remains a mere trap (see the Spiritual Orb below). Their quest is described in "The psychic demon trap (the Fallen)".
 
+If this team is not played, no satchel of mice is provided to the Diakons: before printing, strike out in their faction sheet the paragraph about the satchel with the **two grey baby mice** entrusted by the oracle (or ask them orally to ignore it).
+
 {% macro dragons_group_symbols() %}
 The Fallen introduce themselves at the briefings as mere **automatons**, and really play that part at the start of the evening (with the automatons' {% symbol "white ribbons" for "automaton_symbolic_cloth" %}, a mechanical gait and voice).
 
