@@ -10,10 +10,14 @@ with its media files, and check that these ZIPs are valid.
     python bundle_chrysalis_games.py --check-only             # Only re-check the ZIPs of the latest bundling date (or --date)
 
 ZIPs are written to "___releases/" (git-ignored) as "<YYYY-MM-DD>_<name>_<lang>.zip", and have a single
-top-level folder of the same name, which contains the generated documents ("_output/<lang>/" of the game,
-subfolders included) and the media files of the game (see BUNDLES below).
+top-level folder "<name>_<lang>" (without the date, to keep extracted paths short on Windows), which contains the
+generated documents ("_output/<lang>/" of the game, subfolders included, but not the "emails/" drafts) and the
+media files of the game (see BUNDLES below).
 
-Exit status is non-zero if any step failed. Build failures abort the process before bundling, unless
+Safeguards: the output folders are cleaned before building (no stale files), and mystery parties are only
+processed if their "local.yaml" (real names and emails of participants) and the trombinoscope hold no private data.
+
+Exit status is non-zero if any step failed. Any build or test error aborts the process before bundling, unless
 --keep-going is used.
 
 Python code released under the MIT license.
@@ -32,7 +36,11 @@ REPO_ROOT = Path(__file__).resolve().parent
 PROJECT_FOLDER_NAME = "scenario_fixtures"
 LANGUAGES = ("fr", "en")
 RELEASES_DIR = REPO_ROOT / "___releases"
+DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 DATE_PREFIX_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})_")
+LOCAL_SETTINGS_FILE = REPO_ROOT / "mysteryparty_common" / PROJECT_FOLDER_NAME / "local.yaml"
+TROMBINOSCOPE_DIR = REPO_ROOT / "common_assets" / "trombinoscope"
+PRIVATE_DATA_GAMES = {"mysteryparty_archives", "mysteryparty_mindstorm"}  # Games using local.yaml
 
 # Per game: the ZIP base name (language and date are added), the minimum number of PDFs expected per language
 # (the current counts, so that documents silently no longer generated are detected; raise it when adding documents),
@@ -54,7 +62,7 @@ BUNDLES = {
         media=[]),  # The map is generated (PDF), the ODP sources are not distributed
     "mysteryparty_archives": dict(
         name="mystery_party_chrysalis_archives_maupertuis",
-        min_pdfs=134,
+        min_pdfs=73,
         media=["audio", "images", "teasers"]),
     "mysteryparty_cromlech": dict(
         name="mystery_party_chrysalis_cromlech",
@@ -62,7 +70,7 @@ BUNDLES = {
         media=[]),
     "mysteryparty_mindstorm": dict(
         name="mystery_party_chrysalis_mindstorm_standalone",
-        min_pdfs=140,
+        min_pdfs=99,
         media=["audio", "images", "lg_manor_map_english.png", "Chalkboard-dark.jpg", "Chalkboard-light.jpg"]),
     "alternate_reality_game_auction": dict(
         name="alternate_reality_game_chrysalis_auction",
@@ -75,6 +83,9 @@ STORED_EXTENSIONS = {".mp3", ".mp4", ".flv", ".avi", ".ogg", ".jpg", ".jpeg", ".
                      ".odp", ".odt", ".ods", ".pdf"}
 IGNORED_FILE_NAMES = {"Thumbs.db", "desktop.ini", ".DS_Store"}
 IGNORED_SUFFIXES = {".pyc", ".pyo"}
+# Top-level folders of the generated documents which are not bundled: per-recipient email drafts, which contain
+# heavy copies of other documents, and are meant to be sent by hand with the private participants' addresses
+EXCLUDED_OUTPUT_FOLDERS = {"emails"}
 
 
 class Report:
@@ -111,14 +122,54 @@ def output_dir(game, lang):
 
 # --------------------------------------------------------------------------------------------------- build
 
+def is_placeholder(value):
+    """Tell whether a value of "local.yaml" is empty or an XXX/YYY placeholder, as in "local.yaml.example"."""
+    return value is None or not str(value).strip() or re.fullmatch(r"[XY]+", str(value).strip()) is not None
+
+
+def check_private_data(games, report):
+    """Make sure that no real participant data (names, emails, photos...) can end up in the bundled documents."""
+    section("0. Checking that no private data is used by mystery parties")
+    if not PRIVATE_DATA_GAMES.intersection(games):
+        print("No concerned game")
+        return
+    errors_before = len(report.errors)
+    if LOCAL_SETTINGS_FILE.is_file():
+        import yaml  # Provided by the requirements of the repository
+
+        try:
+            settings = yaml.safe_load(LOCAL_SETTINGS_FILE.read_text(encoding="utf8")) or {}
+        except Exception as exc:
+            report.error("%s is unreadable (%s)" % (LOCAL_SETTINGS_FILE.name, exc))
+            settings = {}
+        for key, value in settings.items():
+            if key == "_CHARACTER_OVERRIDES_":
+                for character, overrides in (value or {}).items():
+                    for field, field_value in (overrides or {}).items():
+                        if not is_placeholder(field_value):
+                            report.error("%s: private value for %s.%s (move the file away to bundle)"
+                                         % (LOCAL_SETTINGS_FILE.name, character, field))
+            elif not is_placeholder(value):
+                report.error("%s: non-placeholder value for '%s' (move the file away to bundle)"
+                             % (LOCAL_SETTINGS_FILE.name, key))
+    private_photos = [p.name for p in TROMBINOSCOPE_DIR.glob("*") if p.is_file() and p.name != ".gitignore"] \
+        if TROMBINOSCOPE_DIR.is_dir() else []
+    if private_photos:
+        report.error("%s contains files (%d, e.g. %s), which would end up in documents"
+                     % (TROMBINOSCOPE_DIR.relative_to(REPO_ROOT).as_posix(), len(private_photos), private_photos[0]))
+    if len(report.errors) == errors_before:
+        print("OK")
+
+
 def build(games, languages, keep_going):
     section("1. Regenerating the games with storygen (make.py)")
     ok = True
     for game in games:
-        command = [sys.executable, str(REPO_ROOT / "make.py"), "build", game]
-        for lang in languages:
-            command += ["--lang", lang]
-        if subprocess.call(command, cwd=REPO_ROOT) != 0:
+        lang_args = [arg for lang in languages for arg in ("--lang", lang)]
+        make_command = [sys.executable, str(REPO_ROOT / "make.py")]
+        # Cleaning first prevents files of renamed or removed documents from being bundled
+        if subprocess.call(make_command + ["clean", game] + lang_args, cwd=REPO_ROOT) != 0 \
+                or subprocess.call(make_command + ["build", game] + lang_args, cwd=REPO_ROOT) != 0:
             ok = False
             print("BUILD FAILED for %s" % game, flush=True)
             if not keep_going:
@@ -130,9 +181,9 @@ def build(games, languages, keep_going):
 
 def check_pdf(path):
     """Return an error message if the PDF looks broken, else None."""
-    from pypdf import PdfReader  # Provided by the storygen dependencies
-
     try:
+        from pypdf import PdfReader  # Provided by the storygen dependencies
+
         with open(path, "rb") as f:
             if f.read(5) != b"%PDF-":
                 return "not a PDF file (bad header)"
@@ -157,22 +208,23 @@ def smoke_test(games, languages, build_start, report):
             if not folder.is_dir():
                 report.error("%s: output folder %s is missing" % (label, folder))
                 continue
-            files = sorted(p for p in folder.rglob("*") if p.is_file())
+            files = sorted(p for p in iter_files(folder)
+                           if p.relative_to(folder).parts[0] not in EXCLUDED_OUTPUT_FOLDERS)
             pdfs = [p for p in files if p.suffix.lower() == ".pdf"]
             pdf_counts[lang] = len(pdfs)
+            errors_before = len(report.errors)
             if len(pdfs) < BUNDLES[game]["min_pdfs"]:
                 report.error("%s: only %d PDF(s) generated, at least %d expected (min_pdfs in BUNDLES)"
                              % (label, len(pdfs), BUNDLES[game]["min_pdfs"]))
                 if not pdfs:
                     continue
-            errors_before = len(report.errors)
             for path in files:
                 relative = path.relative_to(folder).as_posix()
                 if path.stat().st_size == 0:
                     report.error("%s: %s is empty" % (label, relative))
                     continue
                 if build_start is not None and path.stat().st_mtime < build_start - 2:
-                    report.warning("%s: %s was not regenerated by the build (stale file?)" % (label, relative))
+                    report.error("%s: %s was not regenerated by the build (stale file)" % (label, relative))
                 if path.suffix.lower() == ".pdf":
                     problem = check_pdf(path)
                     if problem:
@@ -205,6 +257,8 @@ def collect_entries(game, lang, report):
     entries = []
     generated = output_dir(game, lang)
     for path in iter_files(generated):
+        if path.relative_to(generated).parts[0] in EXCLUDED_OUTPUT_FOLDERS:
+            continue
         entries.append((path, path.relative_to(generated).as_posix()))
     for media in BUNDLES[game]["media"]:
         source = game_folder / media
@@ -219,6 +273,10 @@ def collect_entries(game, lang, report):
     return entries
 
 
+def top_folder_name(game, lang):
+    return "%s_%s" % (BUNDLES[game]["name"], lang)
+
+
 def zip_path(game, lang, date):
     return RELEASES_DIR / ("%s_%s_%s.zip" % (date, BUNDLES[game]["name"], lang))
 
@@ -229,23 +287,32 @@ def bundle(games, languages, date, report):
     for game in games:
         for lang in languages:
             target = zip_path(game, lang, date)
+            errors_before = len(report.errors)
             entries = collect_entries(game, lang, report)
+            if len(report.errors) > errors_before:
+                report.error("%s: ZIP not created, since some files are missing" % target.name)
+                continue
             names = [name for _, name in entries]
-            if len(set(names)) != len(names):
+            if len({name.lower() for name in names}) != len(names):  # Windows extraction is case-insensitive
                 report.error("%s [%s]: media and generated files have conflicting names" % (game, lang))
                 continue
             if not any(name.endswith(".pdf") for name in names):
                 report.error("%s [%s]: no PDF to bundle" % (game, lang))
                 continue
-            top_folder = target.stem
+            top_folder = top_folder_name(game, lang)
             temporary = target.with_name(target.name + ".part")
             start = time.monotonic()
-            with zipfile.ZipFile(temporary, "w", allowZip64=True) as archive:
-                for path, name in entries:
-                    compression = zipfile.ZIP_STORED if path.suffix.lower() in STORED_EXTENSIONS \
-                        else zipfile.ZIP_DEFLATED
-                    archive.write(path, "%s/%s" % (top_folder, name), compress_type=compression)
-            temporary.replace(target)  # Only complete archives get the final name
+            try:
+                with zipfile.ZipFile(temporary, "w", allowZip64=True) as archive:
+                    for path, name in entries:
+                        compression = zipfile.ZIP_STORED if path.suffix.lower() in STORED_EXTENSIONS \
+                            else zipfile.ZIP_DEFLATED
+                        archive.write(path, "%s/%s" % (top_folder, name), compress_type=compression)
+                temporary.replace(target)  # Only complete archives get the final name
+            except (OSError, ValueError) as exc:  # E.g. unreadable file, or ZIP locked by another program
+                temporary.unlink(missing_ok=True)
+                report.error("%s: ZIP creation failed (%s: %s)" % (target.name, type(exc).__name__, exc))
+                continue
             print("%-60s %5d files, %9s, %.0fs" % (
                 target.name, len(entries), human_size(target.stat().st_size), time.monotonic() - start), flush=True)
 
@@ -271,13 +338,13 @@ def check_zips(games, languages, date, report):
             if bad_member:
                 report.error("%s: corrupted member %s" % (label, bad_member))
                 continue
-            top_folder = target.stem
+            top_folder = top_folder_name(game, lang)
             if len(set(names)) != len(names):
                 report.error("%s: duplicate entries" % label)
             if any(not n.startswith(top_folder + "/") for n in names):
                 report.error("%s: entries outside of the top-level folder" % label)
             # Everything generated (and every media) must be in there
-            expected = {"%s/%s" % (top_folder, n) for _, n in collect_entries(game, lang, report)}
+            expected = {"%s/%s" % (top_folder, n) for _, n in collect_entries(game, lang, Report())}
             missing = sorted(expected - set(names))
             if missing:
                 report.error("%s: %d expected file(s) missing, e.g. %s" % (label, len(missing), missing[0]))
@@ -286,7 +353,7 @@ def check_zips(games, languages, date, report):
                 report.error("%s: only %d PDF(s) inside, at least %d expected" % (
                     label, pdf_count, BUNDLES[game]["min_pdfs"]))
             print("%-60s valid, %4d files (%d PDFs): %s" % (
-                label, len(names), pdf_count, "OK" if not missing else "PROBLEMS"), flush=True)
+                label, len(names), pdf_count, "OK" if not missing and pdf_count >= BUNDLES[game]["min_pdfs"] else "PROBLEMS"), flush=True)
 
 
 def latest_bundling_date():
@@ -309,16 +376,19 @@ def main():
     parser.add_argument("--check-only", action="store_true",
                         help="Only check existing ZIPs (those of --date, else of the latest date found)")
     parser.add_argument("--keep-going", action="store_true",
-                        help="Continue with tests and bundling even if some builds failed")
+                        help="Continue with tests and bundling even if some builds or tests failed "
+                             "(never overrides the private data check)")
     args = parser.parse_args()
 
-    games = args.game or list(BUNDLES)
+    games = list(dict.fromkeys(args.game or BUNDLES))
     languages = list(dict.fromkeys(args.lang or LANGUAGES))
     date = args.date or datetime.date.today().isoformat()
     try:
+        if not DATE_RE.fullmatch(date):
+            raise ValueError(date)
         datetime.date.fromisoformat(date)
     except ValueError:
-        parser.error("--date must be YYYY-MM-DD")
+        parser.error("--date must be a valid YYYY-MM-DD date")
 
     report = Report()
     start = time.monotonic()
@@ -330,6 +400,11 @@ def main():
                 raise SystemExit("No ZIP found in %s" % RELEASES_DIR)
         check_zips(games, languages, date, report)
     else:
+        if not args.skip_bundle or not args.skip_build:
+            check_private_data(games, report)
+            if report.errors:
+                print("\nAborting, since private data could leak into the documents")
+                return 1
         build_start = None
         if not args.skip_build:
             build_start = time.time()
@@ -340,8 +415,8 @@ def main():
                     return 1
         if not args.skip_tests:
             smoke_test(games, languages, build_start, report)
-        if report.errors:
-            print("\nAborting before bundling, since generated documents are faulty")
+        if report.errors and not args.keep_going:
+            print("\nAborting before bundling, since generated documents are faulty (use --keep-going to go on)")
             return 1
         if not args.skip_bundle:
             bundle(games, languages, date, report)
