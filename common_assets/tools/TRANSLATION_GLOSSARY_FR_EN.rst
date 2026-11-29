@@ -3050,7 +3050,7 @@ Mystery Party: Mindstorm (L'Affaire Loyd Georges)
      - Berserk ingredient.
    * - Vente Spéciale Privée / Les ventes privées / Ventes Privées d'Alphonse
      - Special Private Sale / Private sales / Alphonse's Private Sales
-     - Heading. BEWARE: the Jinja literal ``"Ventes Privées d'Alphonse"`` in alphonse_special_sales.rst is a data key and must stay in French.
+     - Heading. BEWARE: the Jinja literal of alphonse_special_sales_<lang>.rst is a data key, which must stay equal to the matching section title of gamemaster_assets_checklist_<lang>.yaml.
    * - Venture Prins (livre factice)
      - "Venture Prins" (fake book)
      - Verbatim in-game title.

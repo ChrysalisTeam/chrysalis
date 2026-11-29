@@ -34,7 +34,6 @@ EXCLUDED_DIRS = {".git", ".claude", "___Trash", "_build", "_output", "savegames"
 
 # Accented texts which must stay as is in English sources
 ALLOWED_ACCENTED_TEXTS = [
-    "Ventes Privées d'Alphonse",  # Mindstorm: data key of a document section, in English sources too
     '"é", "è", "ê"',  # Mindstorm duel of honour rules: examples of accented letters
     "Pour le jour où je l'oublierai",  # Archives clues: French caption of a picture, quoted in a gamemaster comment
 ]

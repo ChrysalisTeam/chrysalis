@@ -200,7 +200,7 @@
     - "In multiple small objects and chests, at random"
 
 -
-  - "Ventes Privées d'Alphonse"  # BEWARE, this French title is a data key compared by alphonse_special_sales_en.rst; texts below are automatically extracted to make the public sales menu
+  - "Alphonse's Private Sales"  # BEWARE, this title is a data key compared by documents/alphonse_special_sales_en.rst; texts below are automatically extracted to make the public sales menu
   -
     - "1 gift voucher for a home massage [50¤] {% xitem 'massage_gift_voucher' is provided %}"
     - "1 ULTIMATE BANK SPIDER KIT licence [100¤] {% xitem 'ultimate_bank_spider_kits' is provided %}"

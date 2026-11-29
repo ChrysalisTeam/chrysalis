@@ -11,7 +11,7 @@ Unhoped-for bargains at an equally unhoped-for price...
     Spacer 0 20
 
 {% for section, section_item_structs in murder_party_items %}
-{% if section == "Ventes Privées d'Alphonse" %}
+{% if section == "Alphonse's Private Sales" %}  {# data key: the section title of gamemaster_assets_checklist_en.yaml #}
 
 .. container:: large-font
 
