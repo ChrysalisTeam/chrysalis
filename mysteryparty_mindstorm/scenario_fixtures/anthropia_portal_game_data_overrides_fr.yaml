@@ -561,7 +561,7 @@ messaging:
                 Loyd georges, "au cas où".
 
                 Je n'ai pas des moyens bien sophistiqués en la matière, mais j'ai pu voir plusieurs
-                communications entrantes, le Week-End, provenant d'un **îlot de cabines PangeaTelecom+**,
+                communications entrantes, le Week-End, provenant d'un **îlot de cabines PangeaTelecom**,
                 je ne sais hélas dans quelle ville.
 
                 Bien cordialement, *votre dévoué gestionnaire*.
@@ -1122,7 +1122,7 @@ audio_messages:
             \audio=mix="news_aggressive_intro_012";volume=100\ \pau=6000\
 
 
-    "65_lydia_mining_area_sale":  # remplacer {{ PAYS }}, {{ PRIX }} et {{ REACTIONS }} avant diffusion (voir le planning, 3:00)
+    "65_lydia_mining_area_sale":  # remplacer {{ PAYS }}, {{ PRIX }} et {{ REACTIONS }} avant diffusion (voir le planning, 2:30)
         "title": >-
             Vente d'un gisement minier d'Austrion
         "text": >-

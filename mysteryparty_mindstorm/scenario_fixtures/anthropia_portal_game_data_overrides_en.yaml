@@ -561,7 +561,7 @@ messaging:
                 Georges' manor, "just in case".
 
                 I do not have very sophisticated means in this field, but I was able to see several
-                incoming communications, at the weekend, coming from a **cluster of PangeaTelecom+ booths**,
+                incoming communications, at the weekend, coming from a **cluster of PangeaTelecom booths**,
                 in which city I unfortunately do not know.
 
                 Kind regards, *your devoted estate manager*.
@@ -1122,7 +1122,7 @@ audio_messages:
             \audio=mix="news_aggressive_intro_012";volume=100\ \pau=6000\
 
 
-    "65_lydia_mining_area_sale":  # replace {{ COUNTRY }}, {{ PRICE }} and {{ REACTIONS }} before broadcasting (see the planning, 3:00)
+    "65_lydia_mining_area_sale":  # replace {{ COUNTRY }}, {{ PRICE }} and {{ REACTIONS }} before broadcasting (see the planning, 2:30)
         "title": >-
             Sale of a mining deposit in Austrion
         "text": >-

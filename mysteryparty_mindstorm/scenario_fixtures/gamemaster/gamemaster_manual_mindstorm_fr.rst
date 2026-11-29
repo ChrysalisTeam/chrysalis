@@ -138,7 +138,7 @@ Chaque faction possède initialement UN indice différent sur la localisation de
 - lordaniens : "il habiterait au numéro 556 de sa rue" (très local)
 - doriens : "il habiterait dans une rue nommée Latourbière" (très local)
 - masslaves : "il habiterait en face d'un Centre Commercial GigAchat" (très local)
-- Opal : des communications provenant d'un "îlot de cabines PangeaTelecom+" (très local)
+- Opal : des communications provenant d'un "îlot de cabines PangeaTelecom" (très local)
 - Cynthia : Waden ne parle jamais de ses "séjours à Faeran" le week-end (la ville)
 
 La cachette est le laboratoire secret de Waden : dans la cave de la maisonnette n°556, rue Latourbière, Faeran Sud, en face d'un Centre Commercial GigAchat, et à 50m d'un îlot de cabines PangeaTelecom.
@@ -354,7 +354,7 @@ Si interrogé, le vieil Alphonse raconte l'arrivée de ce colis très tôt, le m
 Pour avancer dans l'enquête, les joueurs peuvent au choix :
 
 - récupérer les **enregistrements de caméra de 8h-10h**, qui mentionnent la manipulation par Loyd Georges d'un livre factice **"Venture Prins"** dans la bibliothèque
-- faire aller chercher le sac en toile brune dans la BIBLIOTHEQUE, un sac contenant une note évoquant le "Venture Prins"  {% xfact 'panorbium_fortuna_bag_remains_in_library' %}
+- faire aller chercher le sac en toile brune dans la BIBLIOTHÈQUE, un sac contenant une note évoquant le "Venture Prins"  {% xfact 'panorbium_fortuna_bag_remains_in_library' %}
 
 Par la suite, l'idée est alors de récupérer le "Venture Prins" dans la bibliothèque, une fois encore en payant l'obéron ou en faisant chanter le vieil Alphonse pour qu'il le fasse lui-même.
 

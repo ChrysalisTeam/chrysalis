@@ -138,7 +138,7 @@ Each faction initially holds ONE different clue about the location of the orb (e
 - Lordanians: "he is said to live at number 556 in his street" (very local)
 - Dorians: "he is said to live in a street named Latourbiere" (very local)
 - Masslavians: "he is said to live opposite a GigAchat Shopping Centre" (very local)
-- Opal: communications coming from a "cluster of PangeaTelecom+ booths" (very local)
+- Opal: communications coming from a "cluster of PangeaTelecom booths" (very local)
 - Cynthia: Waden never mentions his weekend "stays in Faeran" (the city)
 
 The hiding place is Waden's secret laboratory: in the cellar of cottage no. 556, Latourbiere Street, South Faeran, opposite a GigAchat Shopping Centre, and 50 m from a cluster of PangeaTelecom booths.
