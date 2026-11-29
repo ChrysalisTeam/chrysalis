@@ -64,7 +64,7 @@ Fiche mémo du figurant multiple
 - Demander s'ils ont vu une sonnette de table métallique dans la bibliothèque.
 - Annoncer la possibilité d'envoyer un « message spirituel » aux parents Maupertuis, au 42 rue d'Hadès.
 
-**LE {% symbol "Mage Mos Peratys" for "maupertuis_dynasty_founder" %}**
+**LE MAGE MOS PERATYS** {% xsymbol "Mage Mos Peratys" for "maupertuis_dynasty_founder" %}
 
 - Attaquer les intrus du tombeau seulement s'ils ne sont pas des Parcival (avec un jabot bleu), ou s'ils malmènent la momie en la fouillant.
 
