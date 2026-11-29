@@ -104,6 +104,10 @@ HEURE 0:00
 - prendre des photos et vidéos !
 
 
+.. raw:: pdf
+
+    FrameBreak 100
+
 HEURE 0:15
 ------------
 
@@ -210,6 +214,10 @@ HEURE 1:00
 
 - si pas déjà demandé, exposer le cadre photo du chaton (via Alphonse) dans la salle
 
+
+.. raw:: pdf
+
+    FrameBreak 100
 
 HEURE 1:30
 --------------
@@ -329,6 +337,10 @@ HEURE 3:00
 
 
 
+.. raw:: pdf
+
+    FrameBreak 100
+
 HEURE 3:30
 --------------
 
@@ -386,6 +398,10 @@ HEURE 4:30
 - 15mn plus tard, l'obéron s'alarme auprès d'Obsidian que tous les gardes armés semblent avoir disparu du parc et du manoir
 
 
+
+.. raw:: pdf
+
+    FrameBreak 100
 
 HEURE 5:00
 --------------
