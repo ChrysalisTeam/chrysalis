@@ -4587,7 +4587,7 @@ Chrysalis: Descent (The Temple of Nazur) and Chrysalis: Sentience
      - Heading (Title Case); lowercase in running text.
    * - varan impérial / varan royal / varan
      - imperial monitor (lizard) / monitor lizard
-     - Unify "imperial monitor" ("varan royal" too). Bare "le varan" = "the monitor lizard" (master_script, also in lists of beasts); "the monitor" alone only right after "imperial monitor" in the same passage.
+     - Unify "imperial monitor" ("varan royal" too). Bare "le varan" = "the monitor lizard" (gamemaster_script, also in lists of beasts); "the monitor" alone only right after "imperial monitor" in the same passage.
    * - vidéo d'introduction
      - intro video
      - Multimedia cue.

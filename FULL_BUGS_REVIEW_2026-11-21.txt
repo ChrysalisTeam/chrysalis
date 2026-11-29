@@ -21,9 +21,9 @@ MINOR
   Fix: FR "mais cela ressemblait davantage a une mise au placard".
 
 [R-10] Descent: exits mentioned but never described   (partly addressed: the sliding hatch now leads into the Holy
-  of Holies, master_script_en.rst:281; the false partition, the blown-up sub-cavern escape and the link with the
+  of Holies, gamemaster_script_en.rst:281; the false partition, the blown-up sub-cavern escape and the link with the
   filled western entrance were not re-checked)
-  File: rpg_descent/scenario_fixtures/master_script_{fr,en}.rst
+  File: rpg_descent/scenario_fixtures/gamemaster_script_{fr,en}.rst
   Fix: one line per feature saying where it leads.
 
 [R-11] Descent storygen_hooks.py: weak validation errors   (not touched)
@@ -75,7 +75,7 @@ OPEN DECISIONS FOR THE AUTHOR
 ----------------------------------------------------------------------------------------------------
 1. [A-01] Waden's final password is still "lightspeed2  # FIXME to be changed"
    (alternate_reality_game_auction/scenario_fixtures/characters_factions_{fr,en}.yaml:221).
-2. [A-05] commit cb6af77 - the lantern/grate runic references use MEANINGS taken from rpg_descent master_script_fr.rst
+2. [A-05] commit cb6af77 - the lantern/grate runic references use MEANINGS taken from rpg_descent gamemaster_script_fr.rst
    :311/:322 ("Lumiere des fideles" / "Filtre de l'Orthodoxie"), but their rune SYLLABLES ("se ki to | ku ta",
    "ka su | shi ko te") were invented, and no in-game document shows these runes to players (item images have none).
    Keep (and provide a handout/document), rewrite, or revert cb6af77.   (not re-checked)

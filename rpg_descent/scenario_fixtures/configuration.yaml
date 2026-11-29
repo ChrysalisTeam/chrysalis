@@ -20,7 +20,7 @@
 
   "sheets":
     "descent_scenario":
-      "full_sheet": "master_script_{lang}.rst"
+      "full_sheet": "gamemaster_script_{lang}.rst"
 
   "groups":
     "players":
