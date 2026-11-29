@@ -19,6 +19,9 @@ EXCLUDED_CHARACTERS = []  # mystery-party has no sheet for these characters, for
 
 IMPORTANT_MARKER = " IMPORTANT"
 
+# Settings of local.yaml displayed in the documents, whose placeholder values must be filled before a game
+LOCAL_SETTINGS_TO_FILL = ["telephone_exchange_number", "anthropia_portal_url", "mystery_party_date"]
+
 DOCUMENT_TITLES = dict(
     fr=dict(gamemaster_manual="Maître de Jeu", common_lore="Univers du Jeu", table_of_contents="Table des Matières"),
     en=dict(gamemaster_manual="Game Master", common_lore="The Game Universe", table_of_contents="Table of Contents"),
@@ -168,6 +171,13 @@ def prepare_variables(variables, *, language, jinja_env):
             character_properties[k].update(v)  # Override real names and emails
 
     # (the email attachments of the former CHARACTER_OVERRIDES are now in the "email_generation" of configuration.yaml)
+
+    # Placeholders of local.yaml.example (eg. "XXXXXXXXXXX") must be replaced before sending documents to players
+    unfilled_local_settings = [k for k in LOCAL_SETTINGS_TO_FILL
+                               if re.fullmatch(r"X+|Y+", str(variables.get(k) or "X").strip())]
+    if unfilled_local_settings:
+        logging.warning("Placeholder values remain in mysteryparty_common/scenario_fixtures/local.yaml (or its .example), "
+                        "fill them before sending documents: %s", ", ".join(unfilled_local_settings))
 
     master_login = variables["global_parameters"]["master_login"]
     # configuration.yaml gives this id to the gamemaster manual, whose story tags are masked in the facts summary
