@@ -204,7 +204,7 @@ messaging:
 
                 Loyd Georges
             "categories": ["first_contacts"]
-            "gamemaster_hints": "Replace {{ video_link }} with the link of the auction introduction video shown at the start of the game (the original video is in French: http://sharing.prolifik.net/LG_auction_intro_blingbling_french.mp4; in an English game, link your own video, or do not send this message)."
+            "gamemaster_hints": "Replace {{ video_link }} with the link of the auction introduction video shown at the start of the game (the original video is in French; in an English game, link your own video, or do not send this message)."
             "sender_email": >-
                 loyd.georges@anthropia.pg
             "subject": >-

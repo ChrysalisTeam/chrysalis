@@ -1368,14 +1368,6 @@ gamemaster_manual:
         Images
         -------------
 
-        To view the available game images, go to the image gallery:
-
-        http://pangeaweb.org/static/gallery/ (login "chrysalis", password "chryscom")
-
-        *Note that the thumbnails of this gallery may have graphical bugs, but the actual game files do not.*
-
-        If one of these files interests you, press its "GET FILEPATH" link and copy the relative file path which appears.
-
         Example of direct embedding, with a standard restructuredtext directive ::
 
             .. image:: [GAME_FILE_URL "images/emblems/auction_logo_rounded.png"]
