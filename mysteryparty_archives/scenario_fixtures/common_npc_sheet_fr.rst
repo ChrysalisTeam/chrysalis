@@ -154,6 +154,8 @@ Les diacres peuvent détacher les morts de leur ancrage spirituel ; mais les fan
 
 Noter que les êtres morts de **vieillesse**, comme la **Bête**, ne sont pas ancrés, ils errent librement qu'ils soient incarnés ou en errance ; le reste des règles s'applique à eux identiquement. {% xfact "beings_dead_naturally_are_not_anchored" %}
 
+Exceptions à ces règles de phases : la Bête est désormais en permanence désincarnée, et les passages du voleur entre errance et incarnation ne dépendent pas des sons de gong et de cloches (voir leurs fiches respectives).
+
 En tant que fantôme, y compris la Bête : Prêtez attention aux **incantations de l'exorciste**, qui peut vous chasser (en vous repassant en forme spectrale) ou vous attirer lentement à lui (que vous soyez sous forme incarnée ou spectrale, sans changer de forme) ; même la Bête ne fait rien pour éviter cet exorciste, car elle n'est pas censée connaitre ses pouvoirs. Et si vous êtes touché par une fléchette sacrée, vous partez au hasard, en gémissant sous forme spectrale, pendant quelques minutes, puis vous allez voir le MJ discrètement. Plus de détails ci-dessous. {% xfact "beast_does_not_fear_rituals" %}
 
 
