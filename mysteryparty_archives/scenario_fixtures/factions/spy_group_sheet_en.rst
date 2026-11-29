@@ -7,7 +7,7 @@ Faction - The Mirandian secret agents
 {# Secret agent - You are an expert in minesweeping, or in lockpicking, or in magnetic wall scanning #}
 
 You are secret agents from the island of Mirandia, located in the middle of the Diorian Ocean (an island not shown on the world map).
-One of you specialises in lockpicking, and in reading the magnetic fields on objects; another in disarming traps, and in the use of explosives; the last in metal detection and telecommunication.
+One of you specialises in lockpicking, and in opening magnetic locks; another in disarming traps, and in the use of explosives; the last in detecting metals and magnetic fields.
 
 Your tiny country lived in peace, until its mining and maritime riches aroused the greed of its powerful neighbours. The victim of dark economic plots, Mirandia is now heavily in debt, at risk of being annexed by the highest bidder.
 

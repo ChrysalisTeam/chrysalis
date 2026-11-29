@@ -1278,7 +1278,7 @@ Mirandian secret agents
 They absolutely must find a source of wealth to save their country from bankruptcy.
 
 - Minesweeper: knows how to secure traps/cave-ins, owns explosives and candles; knows mechanics well
-- Sounder: knows how to detect metals and surface magnetic fields; senses the abnormal (archaeological, magical or divinatory) nature of artefacts
+- Sounder: knows how to detect metals and surface magnetic fields; thereby spots magnetic inscriptions and prophetic paintings
 - Lockpicker: knows how to force certain padlocks, and open magnetic locks/anti-theft devices; carries ritual potions
 
 Heliossarian explorer-archaeologists

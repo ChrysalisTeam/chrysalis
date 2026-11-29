@@ -1278,7 +1278,7 @@ Agents secrets mirandiens
 Ils doivent impérativement trouver une source de richesses pour sauver leur pays de la faillite.
 
 - Démineur : sait sécuriser des pièges/éboulements, possède des explosifs et des bougies ; connait bien la mécanique
-- Sondeur : sait détecter les métaux et les champs magnétiques de surface ; pressent la nature anormale (archéologique, magique ou divinatoire) des artefacts
+- Sondeur : sait détecter les métaux et les champs magnétiques de surface ; repère ainsi les inscriptions magnétiques et les tableaux prophétiques
 - Crocheteur : sait forcer certains cadenas, et ouvrir des serrures/antivols magnétiques ; porte des potions rituelles
 
 Explorateurs-archéologues héliossars
