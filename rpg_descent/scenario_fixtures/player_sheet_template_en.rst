@@ -7,17 +7,11 @@ Stats
 =====================
 
 .. list-table::
-   :widths: 10 10
-   :header-rows: 1
+   :widths: 10 10 10
 
-   * - Attribute
-     - Value
-   * - Constitution
-     - {{ player.stats.constitution }}
-   * - Agility
-     - {{ player.stats.agility }}
-   * - Observation
-     - {{ player.stats.observation }}
+   * - Constitution: {{ player.stats.constitution }}
+     - Agility: {{ player.stats.agility }}
+     - Observation: {{ player.stats.observation }}
 
 
 Missions
@@ -38,11 +32,7 @@ Skills
 Equipment
 ============
 
-Common:
-
-{% for entry in descent_rpg.common_equipments %}
-- {{ entry }}
-{% endfor %}
+Common: {{ descent_rpg.common_equipments | join("; ") }}.
 
 
 Specific:

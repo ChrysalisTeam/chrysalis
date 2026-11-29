@@ -4507,7 +4507,7 @@ Chrysalis: Descent (The Temple of Nazur) and Chrysalis: Sentience
    * - Saint des Saints
      - Holy of Holies
      - Location.
-   * - Saint des Saints du Temple Yodique
+   * - Saint des Saints du temple yodique
      - Holy of Holies of the Yodic Temple
      - Location heading.
    * - Salle principale du temple (pré-)yodique
