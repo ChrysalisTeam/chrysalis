@@ -1,5 +1,5 @@
-Mettre à jour historique chrysalis-game + slides + FB et SORTIR chrysalis:auction
-https://chrysalis-game.com/fr/cms/a-propos/historique-du-projet/?edit
+Mettre à jour historique chrysalis-games.diskover.me + slides + FB et SORTIR chrysalis:auction
+https://chrysalis-games.diskover.me/fr/jeu-en-realite-alternee/historique-du-projet/?edit
 
 Purger la DB Anthropia de Chrysalis?
 

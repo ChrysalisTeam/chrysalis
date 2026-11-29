@@ -19,7 +19,7 @@ Cet aventurier amateur a en effet découvert un temple enfoui dans le pays midol
 
 .. note::
     
-    Veuillez visionner sur http://chrysalis-game.com/fr/cms/medias/, en vidéo:
+    Veuillez visionner sur https://chrysalis-games.diskover.me/fr/jeu-en-realite-alternee/medias-du-jeu/, en vidéo:
     
     - le raid archéologique de Loyd Georges
     - une petite rétrospective sur le cataclysme de Tunguska
