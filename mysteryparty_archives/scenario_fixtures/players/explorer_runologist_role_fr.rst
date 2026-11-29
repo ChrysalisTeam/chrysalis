@@ -33,7 +33,7 @@ Vous avez appris à décoder quelques systèmes de chiffrement, et gardez sur vo
 Vous savez aussi que certains messages peuvent se dissimuler dans de simples dessins, soit sous forme de stéréogrammes, soit d'anamorphoses. Un peu de lecture à ce sujet :
 
 - https://www.1001experiences.com/aide-stereogramme.html
-- http://www.wonderful-art.fr/illusion-d-optique-anamorphose/
+- https://fr.wikipedia.org/wiki/Anamorphose
 
 {#
     POUR CREER STEREOGRAMMES ET ANAMORPHOSES
