@@ -15,7 +15,7 @@ L'ordre des symboles n'est pas important.
 
 **Messages des Réminiscences Mystiques de l'Anthropologue :**
 
-Lus à travers les lunettes colorées, les codes polychromatiques (et anaglyphes) donnent les mots suivants. *Ces images sont les mêmes dans les versions française et anglaise du jeu.*
+Lus à travers les lunettes colorées, les codes polychromatiques (et anaglyphes) donnent les mots suivants. *Ces images sont propres à la version française : la version anglaise du jeu en utilise des traductions (voir les solutions anglaises).*
 
 - Message « Grimoire traceur » : GRIMOIRE TRACEUR (légende associée, en police gothique Fraktur : « serrure vortex abyssal »)
 - Message « Domaine Interdit » : DOMAINE INTERDIT
