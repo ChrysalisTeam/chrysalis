@@ -13,7 +13,7 @@ Vous commencez donc à avoir une certaine habileté à la confection de potions,
 Les ingrédients que vous possédez
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
-{# voir https://harrypotter.fandom.com/fr/wiki/Cat%C3%A9gorie:Ingr%C3%A9dients_de_potions et https://sain-et-naturel.ouest-france.fr/voici-liste-plantes-medicinales.html#}
+{# voir https://harrypotter.fandom.com/fr/wiki/Cat%C3%A9gorie:Ingr%C3%A9dients_de_potions#}
 
 **Au domicile familial** : Alchémille, Bile de tatou, Chrysope, Champignon écarlate, Digitale, Essence de ciguë, Ether, Foie de chauve-souris, Joubarbe, Livèche, Mandragore, Œil de triton, Pierre de lune, Polygonum, Rosée d'éclair, Sang de salamandre, Sumac vénéneux, Seigle barbaquin, Venin de tarantule.
 {% xfact "parcival_alchemist_has_all_ingredients_for_flex_elixir_recipe" %} {% xfact "parcival_alchemist_has_all_ingredients_for_clarity_lotion_recipe" %}
