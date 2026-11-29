@@ -5,11 +5,6 @@ CHRYSALIS: DESCENT RPG MANUAL 1.0
 
 {% include "license_notice_en.rst" %}
 
-.. note::
-
-   This manual was translated from French. Some translation errors may remain,
-   and some media (images, documents, audio recordings, props...) may still be untranslated.
-
 
 
 .. TODO: traps, clues, puzzles, to be added here and there, depending on the players' experience (in particular, relating to *geology and concretions?*)

@@ -4,11 +4,6 @@ CARCASSES
 {% include "license_notice_en.rst" %}
 
 
-.. note::
-
-   This manual was translated from French. Some translation errors may remain,
-   and some media (images, documents, audio recordings, props...) may still be untranslated.
-
 The characters
 =====================
 

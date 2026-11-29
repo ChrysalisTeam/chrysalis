@@ -4,11 +4,6 @@ Chrysalis: Sentience - The Alchemist Is Dead
 {% include "license_notice_en.rst" %}
 
 
-.. note::
-
-   This manual was translated from French. Some translation errors may remain,
-   and some media (images, documents, audio recordings, props...) may still be untranslated.
-
 **Common abilities of the "sapient" animals:**
 
 - communicate telepathically with the other "sapient" animals (range: 5 km)
