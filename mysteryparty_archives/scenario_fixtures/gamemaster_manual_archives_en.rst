@@ -639,7 +639,7 @@ A player can be harmed in the following cases:
 
 - If they are touched by a phantom in disembodied phase (in spectral wandering): **sacred injury**. If they are attacked at length by the phantom Beast, or stand in a phantom's way instead of fleeing, it ends up killing them. {% xfact "phantom_touch_harms_the_living_only_when_disincarnated" %}
 
-- If they touch cursed remains, such as a sounding skull or the bones that go with it: **sacred injury**. {% xfact "cursed_skull_and_bones_give_sacred_injuries" %} A pentacle, for its part, is NOT dangerous, except during a ritual. {% xfact "pentacle_is_not_harmful_oustide_rituals" %}
+- If they touch cursed remains, such as a sounding skull or the bones that go with it: **sacred injury**. {% xfact "cursed_skull_and_bones_give_sacred_injuries" %} A pentacle, for its part, is NOT dangerous, except during a ritual. {% xfact "pentacle_is_not_harmful_outside_rituals" %}
 
 - If they set off a physical or magical trap, that is to say knock a **jingle bell** to the floor (e.g. a thread stretched across an aisle) or trigger the chirp of a presence-detecting **cicada** (e.g. by opening a chest), or even a **light flash** (a trap signal announced to the players in their rules): **biological injury**.
  {% xfact "cicada_or_minibell_sound_mean_injury" %}
@@ -1161,7 +1161,7 @@ The avatars initially refuse to let anyone continue the ritual, begun by the Ark
 
 The pentacle and the ritual objects are still in place, as the traitor did not dare touch this sacred magic that he does not know, and moreover cannot, by nature, carry novels. {% xfact "avatars_cannot_carry_novels" %}
 
-After so many centuries, this canonical pentacle has gone out: it must be reactivated before the ritual (unless already done, e.g. for the Stasis of the Beast), which requires **at least 4 initiates** (see the Invoker's sheet). The 3 Diakons must therefore enlist the Anthropologist, a Ritualist of {% symbol "Bahamoot" for "god_of_diakons" %} and the only other initiate among the players. {% xfact "penatacle_activation_requires_4_ritualists" %}
+After so many centuries, this canonical pentacle has gone out: it must be reactivated before the ritual (unless already done, e.g. for the Stasis of the Beast), which requires **at least 4 initiates** (see the Invoker's sheet). The 3 Diakons must therefore enlist the Anthropologist, a Ritualist of {% symbol "Bahamoot" for "god_of_diakons" %} and the only other initiate among the players. {% xfact "pentacle_activation_requires_4_ritualists" %}
 
 It is only once the final battle plan is well established, or the villain already eliminated by some means, that the avatars agree to return home and let the Exorcist's ritual send them back to their worlds for good.  {% xfact "diakon_exorcist_knows_how_to_expel_avatars" %}
 

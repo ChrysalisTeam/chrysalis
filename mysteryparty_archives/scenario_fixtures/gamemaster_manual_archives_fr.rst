@@ -639,7 +639,7 @@ Un joueur peut être atteint dans les cas suivants :
 
 - S’il se fait toucher par un fantôme en phase désincarnée (en errance spectrale) : **blessure sacrée**. S'il se fait attaquer durablement par la Bête fantôme, ou fait obstacle à un fantôme au lieu de s'enfuir, cela finit par le tuer. {% xfact "phantom_touch_harms_the_living_only_when_disincarnated" %}
 
-- S’il touche une dépouille maudite, comme un crâne sonore ou les ossements qui vont avec {% xfact "cursed_skull_and_bones_give_sacred_injuries" %} : **blessure sacrée**. Un pentacle, lui, n'est PAS dangereux, hormis durant un rituel. {% xfact "pentacle_is_not_harmful_oustide_rituals" %}
+- S’il touche une dépouille maudite, comme un crâne sonore ou les ossements qui vont avec {% xfact "cursed_skull_and_bones_give_sacred_injuries" %} : **blessure sacrée**. Un pentacle, lui, n'est PAS dangereux, hormis durant un rituel. {% xfact "pentacle_is_not_harmful_outside_rituals" %}
 
 - S’il déclenche un piège physique ou magique, c'est-à-dire fait tomber un **grelot** par terre (ex. fil tendu dans une allée) ou déclenche le cri d'une **cigale** à détecteur de présence (ex. en ouvrant un coffre), voire un **flash lumineux** (signal de piège annoncé aux joueurs dans leurs règles) : **blessure biologique**.
  {% xfact "cicada_or_minibell_sound_mean_injury" %}
@@ -1161,7 +1161,7 @@ Les avatars refusent initialement que quiconque continue le rituel, commencé pa
 
 Le pentacle et les objets du rituel sont toujours en place, le traître n’ayant pas osé toucher à cette magie sacrée qu’il ne connait pas, et ne pouvant de plus, par nature, transporter des romans. {% xfact "avatars_cannot_carry_novels" %}
 
-Après tant de siècles, ce pentacle canonique s'est éteint : il faut le réactiver avant le rituel (si ce n'est déjà fait, par exemple pour la Stase de la Bête), ce qui demande **au moins 4 initiés** (voir la fiche de l'invocateur). Les 3 diacres doivent donc s'adjoindre l'anthropologue, ritualiste de {% symbol "Bahamoot" for "god_of_diakons" %} et seul autre initié parmi les joueurs. {% xfact "penatacle_activation_requires_4_ritualists" %}
+Après tant de siècles, ce pentacle canonique s'est éteint : il faut le réactiver avant le rituel (si ce n'est déjà fait, par exemple pour la Stase de la Bête), ce qui demande **au moins 4 initiés** (voir la fiche de l'invocateur). Les 3 diacres doivent donc s'adjoindre l'anthropologue, ritualiste de {% symbol "Bahamoot" for "god_of_diakons" %} et seul autre initié parmi les joueurs. {% xfact "pentacle_activation_requires_4_ritualists" %}
 
 C'est uniquement une fois le plan de bataille finale bien établi, ou le méchant déjà supprimé par un quelconque moyen, que les avatars acceptent de retourner chez eux et de laisser le rituel de l'exorciste les renvoyer définitivement dans leurs mondes.  {% xfact "diakon_exorcist_knows_how_to_expel_avatars" %}
 
