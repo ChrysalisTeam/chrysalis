@@ -64,6 +64,10 @@ Memo card of the multiple NPC actor
 - Ask whether they have seen a metal table bell in the library.
 - Announce that a "spiritual message" can be sent to the Maupertuis parents, at 42 Hades Street.
 
+.. raw:: pdf
+
+    FrameBreak 100
+
 **THE MAGUS MOS PERATYS** {% xsymbol "Magus Mos Peratys" for "maupertuis_dynasty_founder" %}
 
 - Attack the intruders of the tomb only if they are not Parcivals (with a blue jabot), or if they mistreat the mummy by searching it.

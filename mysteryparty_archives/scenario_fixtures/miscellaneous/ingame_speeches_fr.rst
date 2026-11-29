@@ -68,6 +68,10 @@ Version alternative en alexandrins (par Cyck du Clivra) :
     Que nos pauvres âmes soient libérées du tourment
 
 
+.. raw:: pdf
+
+    FrameBreak 100
+
 Après la musique :
 
 ::

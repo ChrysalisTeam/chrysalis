@@ -77,6 +77,10 @@ H+X : [Musiques] Se tenir prêt à déclencher les 3 phases de la musique de bat
 
 H+X : [Musique] Quelques minutes après la suppression de la Clôture Absolue (provoquée par la mort du druide, par fléchette maudite ou par le rituel d'expulsion des diacres), les joueurs doivent être rassemblés en bas des escaliers par les automates. Puis c'est l'épilogue musical, avec le **retour de l'Ankou** qui appelle à lui les fantômes nantis de leurs **ailes** (ALLUMER alors le projecteur jusqu'à la fin de l'épilogue), puis le discours d'adieux d'Octave, puis le départ des fantômes. Les automates raccompagnent ensuite les joueurs vers la salle de briefing.
 
+.. raw:: pdf
+
+    FrameBreak 100
+
 H+X : [Musique] **Debriefing** avec les joueurs et figurants :
 
 - Résumer EN MUSIQUE le dénouement du jeu.

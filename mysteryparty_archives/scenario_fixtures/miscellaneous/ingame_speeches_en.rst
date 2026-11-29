@@ -68,6 +68,10 @@ Alternative version in verse (by Cyck du Clivra):
     That our poor souls be released from torment
 
 
+.. raw:: pdf
+
+    FrameBreak 100
+
 After the music:
 
 ::
