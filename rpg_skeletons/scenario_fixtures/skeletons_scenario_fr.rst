@@ -399,7 +399,7 @@ Dans la salle du trône :
   - Elle demande à ALPHA (Brunissende) quand est-ce que celle-ci pourra lui raconter d'autres histoires de sa vie passée à la cour du roi, ou dans les steppes méridionales
   - Elle demande aux autres squelettes qui ils sont, s'ils n'ont pas des anecdotes, ou des contes, issus de leur vie passée (réponse : NON)
   - Elle est (optionnellement) ravie de récupérer le lapin Loulou, et demande s'il a été sage
-  - Elle va se changer en tenue de lin et de cuir, plus pratique
+  - Elle quitte sa tenue de cours et va se changer en tenue de jardinage, de lin et de cuir, plus pratique
   - En revenant, elle offre une **mygale domestiquée** à ALPHA (Brunissende), qui en effet adore cela
   - Elle file ensuite au potager avec CONRAD (qui s'arme de son hachoir pour servir de bêche)
   - Elle propose aux squelettes de venir jardiner aussi quand ils sont reposés
@@ -425,7 +425,7 @@ Dans la salle du trône :
 
 - C'est l'heure du dîner
 
-  - SAPHIR revient toute joyeuse de sa chambre, où elle était allée se changer : elle a reçu des nouvelles de Childéric. Il va bien, s'excuse d'être parti si vite, mais dit être sur la piste d'anciennes magies runiques très intéressantes *(c'est un faux mot envoyé par FOULQUES)*
+  - SAPHIR revient toute joyeuse de sa chambre, où elle était allée troquer sa tenue de jardinage contre une tenue de dîner : elle a reçu des nouvelles de Childéric. Il va bien, s'excuse d'être parti si vite, mais dit être sur la piste d'anciennes magies runiques très intéressantes *(c'est un faux mot envoyé par FOULQUES)*
   - À table, la première moitié du repas se déroule tranquillement
   - Soudain, 5 sons d'olifant : attaque gravissime, c'est le branle-bas de combat !
 

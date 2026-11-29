@@ -398,7 +398,7 @@ In the throne room:
   - She asks ALPHA (Brunissende) when she will be able to tell her more stories of her past life at the king's court, or in the southern steppes
   - She asks the other skeletons who they are, and whether they have any anecdotes, or tales, from their past lives (answer: NO)
   - She is (optionally) delighted to get the rabbit Loulou back, and asks whether he has been good
-  - She goes to change into a more practical linen and leather outfit
+  - She takes off her school clothes and goes to change into a more practical gardening outfit, of linen and leather
   - On returning, she gives a **tame tarantula** to ALPHA (Brunissende), who indeed loves that sort of thing
   - She then dashes off to the vegetable patch with CONRAD (who arms himself with his cleaver to use as a spade)
   - She invites the skeletons to come and garden too once they are rested
@@ -424,7 +424,7 @@ In the throne room:
 
 - It is dinner time
 
-  - SAPHIR comes back all joyful from her bedroom, where she had gone to change: she has received news from Childeric. He is well, apologises for having left so quickly, but says he is on the trail of very interesting ancient runic magics *(it is a fake note sent by Foulques)*
+  - SAPHIR comes back all joyful from her bedroom, where she had gone to swap her gardening clothes for a dinner outfit: she has received news from Childeric. He is well, apologises for having left so quickly, but says he is on the trail of very interesting ancient runic magics *(it is a fake note sent by Foulques)*
   - At the table, the first half of the meal goes by peacefully
   - Suddenly, 5 oliphant blasts: an extremely serious attack, all hands to battle stations!
 
