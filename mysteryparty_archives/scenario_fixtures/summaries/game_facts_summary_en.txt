@@ -7,7 +7,7 @@ Facts and involved characters
 
 {% if facts_registry %}
 
-*Characters who are author of a fact are marked in bold. The Game Master is not listed, and facts of the in-game clues documents are attributed to "<master>".*
+*Characters who are author of a fact are marked in bold. The Game Master's manual is not taken into account; "gamemaster" designates his assets lists, and facts of the in-game clues documents are attributed to "<master>".*
 
 .. list-table::
    :widths: 50 50

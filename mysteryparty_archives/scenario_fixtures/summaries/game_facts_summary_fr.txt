@@ -7,7 +7,7 @@ Faits et protagonistes impliqués
 
 {% if facts_registry %}
 
-*Les personnages auteurs d'un fait sont en gras. Le maître de jeu n'est pas listé, et les faits des documents d'indices en jeu sont attribués à "<master>".*
+*Les personnages auteurs d'un fait sont en gras. Le manuel du maître de jeu n'est pas pris en compte ; "gamemaster" désigne ses listes de matériel, et les faits des documents d'indices en jeu sont attribués à "<master>".*
 
 .. list-table::
    :widths: 50 50
