@@ -154,11 +154,11 @@ Votre arrivée en jeu
 
 Durant les briefings, présentez-vous aux autres joueurs comme des "automates", mieux vaut qu'ils pensent que vous êtes de simples figurants.
 
-Au début de la soirée, vous jouerez réellement des automates. Des habits très sobres et vieillots peuvent faire l'affaire, un peu de maquillage sur le visage sera bienvenu.
+Au début de la soirée, vous jouerez réellement des automates. Des habits très sobres et vieillots peuvent faire l'affaire, un peu de maquillage sur le visage sera bienvenu. Portez les {% symbol "rubans blancs" for "automaton_symbolic_cloth" %} des automates (*fournis par les organisateurs*) autour du cou et des poignets, et obéissez, comme eux, au {% symbol 'Dominion' for 'androids_command_bracelet_name' %}, le bracelet de commandement de l'inventeur.
 
 Vous pouvez assister de loin à l'introduction du jeu, puis vous irez vaquer à des occupations d'automates dans la bibliothèque (faire la poussière, faire le service, saluer les visiteurs arrivant dans les lieux...), en gardant une démarche et une voix très mécaniques. Ne vous préoccupez pas des personnages déjà présents sur place, ni des fantômes.
 
-Lorsque vous rencontrez les diacres de {% symbol "Bahamoot" for "god_of_diakons" %} (qui portent une étole violette), on présume que les souris s'enfuient de leur besace, et vont chacune prendre le contrôle d'un automate, le dotant ainsi d'une personnalité quasi humaine.
+Lorsque vous rencontrez les diacres de {% symbol "Bahamoot" for "god_of_diakons" %} (qui portent une étole violette), on présume que les souris s'enfuient de leur besace, et vont chacune prendre le contrôle d'un automate, le dotant ainsi d'une personnalité quasi humaine. **Retirez alors vos rubans blancs** : vous n'obéissez plus au {% symbol 'Dominion' for 'androids_command_bracelet_name' %}.
 
 Dès lors, vous faites partie du monde des vivants de Pangéa, donc vous devenez sensibles à tout ce qu'un humain craindrait (en particulier les fantômes errants), et vous êtes soumis aux règles du {% symbol "Serment de Zarathoustra" for "unbreakable_oath_name" %}. Vous gardez une attitude un peu mécanique, car votre corps est fait ainsi.
 
