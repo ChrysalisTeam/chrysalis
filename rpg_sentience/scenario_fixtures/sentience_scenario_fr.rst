@@ -11,8 +11,6 @@ Chrysalis:Sentience - L'alchimiste est morte
 - comprendre le langage parlé des humains
 - communiquer rudimentairement avec les membres (non "sapiens") de sa PROPRE espèce
 
-°
-
 **Ouistiti**
 
 - perçu comme "super mignon" par les humains
@@ -22,8 +20,6 @@ Chrysalis:Sentience - L'alchimiste est morte
 - jongle avec des petits objets
 - nage sous l'eau
 - polyglotte : communique aussi rudimentairement avec les AUTRES espèces animales
-
-°
 
 **Hibou**
 
@@ -35,8 +31,6 @@ Chrysalis:Sentience - L'alchimiste est morte
 - a un peu observé les mœurs des humains du village
 - inception : sait insérer une idée, une envie, un sujet de discussion, dans la tête d'un humain
 
-°
-
 **Wombat (marsupial fouisseur)**
 
 - perçu comme un nuisible par les humains
@@ -46,8 +40,6 @@ Chrysalis:Sentience - L'alchimiste est morte
 - poche ventrale de stockage
 - bouclier cartilagineux sur le postérieur
 - psychologue : sait jauger l'authenticité d'une réaction humaine
-
-°
 
 **Tortue ancestrale (PNJ)**
 
@@ -141,7 +133,7 @@ Dans la foulée, Joséphine ramène de la ville un fidèle allié de son début 
 - **La vraie lettre de Séléné**, tapée à la machine à écrire, qui dénonce au bourgmestre les fouilles illicites : interceptée par Joséphine, qui l'a gardée (pour faire pression sur la Société Minéralys le moment venu) dans son **coffre-fort personnel**, à l'Hôtel de Village.
 - **Les papiers et carnets de bord des 3 explorateurs**, au sigle de Minéralys : Séléné les avait glissés dans son grimoire de vie ; ce sont les "carnets insérés dedans" que Joséphine récupère (scène 2) et range dans son coffre-fort.
 - **Le grimoire de vie** : ses dernières pages (l'explosion, les tombes, la lettre au bourgmestre, le mécanisme du coffret métallique) finissent dans le coffre-fort de Joséphine ; s'il n'a pas été escamoté entièrement, le reste du grimoire est dans les sacoches d'Abélard, à l'auberge.
-- **Le coffret métallique et sa mâchoire** : dans le coffre-fort (scènes 2 et 4), puis dans le sac de Joséphine, puis dans le bureau du bourgmestre (scène 5). Le coffre-fort s'ouvre avec la combinaison que les animaux peuvent épier (scène 4).
+- **Le coffret métallique et sa mâchoire** : dans le coffre-fort (scènes 2 et 4) ; en scène 5, Joséphine en sort la mâchoire, qui passe dans son sac puis dans le bureau du bourgmestre, tandis que le coffret vide reste dans le coffre-fort. Le coffre-fort s'ouvre avec la combinaison que les animaux peuvent épier (scène 4).
 - **La fausse lettre de menaces**, manuscrite et signée "Séléné" : le bourgmestre la garde ; l'apothicaire, archiviste, peut la lui demander (scène 4).
 - **L'écriture de Séléné** : ses manuscrits restés dans la tour (que les sapiens peuvent prendre au prélude, ou qu'Abélard rapporte en scène 4) ; ses missives, elles, sont toujours tapées à la machine.
 - **La vraie écriture de Dorina** : les lettres de Dorina conservées par Séléné dans la tour, ou Dorina elle-même (scène 4).
@@ -178,7 +170,8 @@ De son côté, elle-même s'occupe de préparer des funérailles dignes à Sél�
 
 - Un **étrange cratère** est présent là où un rocher était tombé non loin de la tour, lors de l'explosion.
 - Des outils et ingrédients divers (dont des poisons) peuvent être trouvés dans la tour de l'alchimiste. 
-- Il manque son énorme **grimoire de vie**, là où elle conservait tous ses écrits et documents précieux, ainsi que son journal intime.
+- Il manque son énorme **grimoire de vie**, là où elle consignait ses recherches et conservait ses documents précieux, ainsi que son journal intime.
+- Quelques manuscrits de Séléné (notes, brouillons) traînent encore dans la tour, ainsi que les lettres que lui écrivait l'Enchanteresse Dorina.
 - Quelques morceaux de roche, de métal, de cristal, ont aussi disparu des étagères.
 - La tortue ancestrale peut raconter les événements autour de l'explosion minière, du point de vue de l'alchimiste.
 
@@ -267,7 +260,7 @@ Il demande en retour la clé du poste télégraphique (dont il est AUSSI respons
 
 Au poste télégraphique, Joséphine envoie bien ce **message de statut** ; mais elle envoie aussi un **autre message**, à la Société Minéralys, en y résumant très neutrement la situation, et en disant qu'elle agit pour que "l'affaire des éboulis" reste non élucidée.
 
-Joséphine va ensuite travailler dans son bureau à l'Hôtel de Village, et vérifie dans son coffre-fort personnel la présence d'un petit coffret métallique très lourd et extrêmement bien fermé (impossible à ouvrir sans connaître son mécanisme secret, que Séléné décrit dans les dernières pages du grimoire de vie). Ce coffret contient une **mâchoire métallique** aux dents d'acier : la pièce enchantée d'un piège à monstres, que Séléné avait confisquée à des braconniers et mise sous clé. Les animaux peuvent potentiellement voir la combinaison secrète du coffre-fort (depuis la fenêtre, ou cachés dans le bureau), et revenir l'ouvrir plus tard.
+Joséphine va ensuite travailler dans son bureau à l'Hôtel de Village, range la clé du poste télégraphique dans son coffre-fort personnel, et y vérifie la présence d'un petit coffret métallique très lourd et extrêmement bien fermé (impossible à ouvrir sans connaître son mécanisme secret, que Séléné décrit dans les dernières pages du grimoire de vie). Ce coffret contient une **mâchoire métallique** aux dents d'acier : la pièce enchantée d'un piège à monstres, que Séléné avait confisquée à des braconniers et mise sous clé. Les animaux peuvent potentiellement voir la combinaison secrète du coffre-fort (depuis la fenêtre, ou cachés dans le bureau), et revenir l'ouvrir plus tard.
 
 
 5 - La soirée amène des coups de théâtre
@@ -279,7 +272,7 @@ Si le **grimoire de vie** a été escamoté/altéré par Joséphine, et qu'Abél
 
 Si, à un moment, Abélard est mis devant le fait que l'écriture de la **fausse lettre** de menaces de Séléné ne correspond pas à celle trouvée sur les autres manuscrits, alors il se lance dans une contre-enquête, en paraissant de plus en plus troublé.
 
-En fonction des différentes informations que peut rapporter l'apothicaire, le premier niveau de **conspiration** est, ou non, exposé ; si c'est le cas, aussi bien Joséphine qu'Abélard prennent *officiellement* leurs distances envers le bourgmestre, sans non plus l'accuser. Joséphine peut mettre en évidence que le **toucan** à bec vert appartiendrait en fait à l'Enchanteresse Dorina.
+En fonction des différentes informations que peut rapporter l'apothicaire, le premier niveau de **conspiration** est, ou non, exposé ; si c'est le cas, aussi bien Joséphine qu'Abélard prennent *officiellement* leurs distances envers le bourgmestre, sans non plus l'accuser. Sinon, Joséphine peut, l'air de rien, rappeler que le **toucan** à bec vert est celui de l'Enchanteresse Dorina, pour orienter l'enquête vers elle (et donc vers la mort du toucan, qui confond son père).
 
 Joséphine rassure son père - qui n'en mène quand même pas large - comme elle peut, et lui confirme que leur **rendez-vous** du soir tient toujours. Si elle a obtenu la potion narcotique de l'apothicaire, elle en verse discrètement dans la gourde de vin que son père et le notaire emportent pour leur attente.
 

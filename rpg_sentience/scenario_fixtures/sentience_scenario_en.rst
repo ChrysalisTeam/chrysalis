@@ -10,8 +10,6 @@ Chrysalis: Sentience - The Alchemist Is Dead
 - understand the spoken language of humans
 - communicate rudimentarily with the (non-"sapient") members of their OWN species
 
-°
-
 **Marmoset**
 
 - perceived as "super cute" by humans
@@ -21,8 +19,6 @@ Chrysalis: Sentience - The Alchemist Is Dead
 - juggles with small objects
 - swims underwater
 - polyglot: also communicates rudimentarily with the OTHER animal species
-
-°
 
 **Owl**
 
@@ -34,8 +30,6 @@ Chrysalis: Sentience - The Alchemist Is Dead
 - has observed the ways of the village humans a little
 - inception: knows how to insert an idea, a desire, a topic of conversation, into a human's head
 
-°
-
 **Wombat (burrowing marsupial)**
 
 - perceived as vermin by humans
@@ -45,8 +39,6 @@ Chrysalis: Sentience - The Alchemist Is Dead
 - belly pouch for storage
 - cartilaginous rump shield
 - psychologist: knows how to gauge the authenticity of a human reaction
-
-°
 
 **Ancestral Tortoise (NPC)**
 
@@ -140,7 +132,7 @@ In the process, Josephine brings back from the city a faithful ally from the sta
 - **Selene's real letter**, typed on her typewriter, which denounces the illicit diggings to the burgomaster: intercepted by Josephine, who has kept it (to put pressure on the Mineralys Company when the time comes) in her **personal safe**, at the Town Hall.
 - **The papers and logbooks of the 3 explorers**, bearing the Mineralys emblem: Selene had slipped them into her Grimoire of Life; they are the "notebooks inserted in it" that Josephine takes (scene 2) and stores in her safe.
 - **The Grimoire of Life**: its last pages (the explosion, the graves, the letter to the burgomaster, the mechanism of the metal casket) end up in Josephine's safe; unless it was spirited away entirely, the rest of the Grimoire is in Abelard's saddlebags, at the inn.
-- **The metal casket and its jaw**: in the safe (scenes 2 and 4), then in Josephine's bag, then in the burgomaster's office (scene 5). The safe opens with the combination that the animals can spy on (scene 4).
+- **The metal casket and its jaw**: in the safe (scenes 2 and 4); in scene 5, Josephine takes the jaw out of it, carries it in her bag, then hides it in the burgomaster's office, while the empty casket stays in the safe. The safe opens with the combination that the animals can spy on (scene 4).
 - **The forged threatening letter**, handwritten and signed "Selene": the burgomaster keeps it; the apothecary, as archivist, can ask him for it (scene 4).
 - **Selene's handwriting**: her manuscripts left in the tower (which the sapients can take during the Prelude, or which Abelard brings back in scene 4); her missives, on the other hand, are always typed.
 - **Dorina's real handwriting**: Dorina's letters kept by Selene in the tower, or Dorina herself (scene 4).
@@ -177,7 +169,8 @@ For her part, she takes care of preparing a dignified funeral for Selene, by con
 
 - A **strange crater** is present where a rock fell not far from the tower, during the explosion.
 - Various tools and ingredients (including poisons) can be found in the alchemist's tower.
-- Her enormous **Grimoire of Life** is missing, where she kept all her writings and precious documents, as well as her diary.
+- Her enormous **Grimoire of Life** is missing, where she recorded her research and kept her precious documents, as well as her diary.
+- A few of Selene's handwritten manuscripts (notes, drafts) are still lying about in the tower, as well as the letters the Enchantress Dorina wrote to her.
 - A few pieces of rock, metal and crystal have also disappeared from the shelves.
 - The Ancestral Tortoise can recount the events surrounding the mining explosion, from the alchemist's point of view.
 
@@ -266,7 +259,7 @@ In return he asks for the key to the telegraph office (for which he is ALSO resp
 
 At the telegraph office, Josephine does indeed send this **status message**; but she also sends **another message**, to the Mineralys Company, summarising the situation in very neutral terms, and saying that she is acting so that "the rockfall affair" remains unsolved.
 
-Josephine then goes to work in her office at the Town Hall, and checks in her personal safe for the presence of a small, very heavy and extremely well-locked metal casket (impossible to open without knowing its secret mechanism, which Selene describes in the last pages of the Grimoire of Life). This casket holds a **metal jaw** with steel teeth: the enchanted part of a monster trap, which Selene had confiscated from poachers and put under lock and key. The animals can potentially see the secret combination of the safe (from the window, or hidden in the office), and come back later to open it.
+Josephine then goes to work in her office at the Town Hall, puts the telegraph office key away in her personal safe, and checks there for the presence of a small, very heavy and extremely well-locked metal casket (impossible to open without knowing its secret mechanism, which Selene describes in the last pages of the Grimoire of Life). This casket holds a **metal jaw** with steel teeth: the enchanted part of a monster trap, which Selene had confiscated from poachers and put under lock and key. The animals can potentially see the secret combination of the safe (from the window, or hidden in the office), and come back later to open it.
 
 
 5 - The evening brings dramatic twists
@@ -278,7 +271,7 @@ If the **Grimoire of Life** has been spirited away/altered by Josephine, and Abe
 
 If, at some point, Abelard is confronted with the fact that the handwriting of Selene's **forged** threatening **letter** does not match that found on the other manuscripts, then he launches into a counter-investigation, appearing increasingly troubled.
 
-Depending on the various pieces of information the apothecary may bring back, the first level of **conspiracy** is, or is not, exposed; if it is, both Josephine and Abelard *officially* distance themselves from the burgomaster, without accusing him either. Josephine can point out that the green-billed **toucan** supposedly belongs to the Enchantress Dorina.
+Depending on the various pieces of information the apothecary may bring back, the first level of **conspiracy** is, or is not, exposed; if it is, both Josephine and Abelard *officially* distance themselves from the burgomaster, without accusing him either. Otherwise, Josephine can casually point out that the green-billed **toucan** is the Enchantress Dorina's, to steer the investigation towards her (and so towards the toucan's death, which exposes her father).
 
 Josephine reassures her father - who is nonetheless far from at ease - as best she can, and confirms to him that their evening **rendezvous** still stands. If she has obtained the narcotic potion from the apothecary, she discreetly pours some into the flask of wine that her father and the notary take along for their wait.
 
