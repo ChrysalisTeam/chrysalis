@@ -34,6 +34,11 @@ Once the requirements are installed (see `Common setup`_ below), the "make.py" s
 The optional game folder must come right after the command. ``--lang fr|en`` (can be repeated) restricts the languages processed. Other options are passed as-is to the ``pychronia_storygen build`` or ``pychronia_storygen clean`` command (e.g. ``--no-pdf``, ``--skip-document-splitting``, ``--variable decorations=false``, ``--only <pattern>``, ``--dry-run``), see `Generation of PDF scenario files and other documents`_. All builds are run even if some fail (e.g. on scenario coherence errors), the failed ones are listed at the end, and the script then exits with a non-zero status.
 
 
+Release bundles
+================
+
+``python bundle_chrysalis_games.py`` regenerates all games (via "make.py"), smoke-tests the generated PDFs, bundles each game and language as a ``<YYYY-MM-DD>_<name>_<lang>.zip`` in the git-ignored "___releases/" folder (generated documents plus media files), and checks that these ZIPs are valid. Use ``--game``, ``--lang``, ``--skip-build``, ``--skip-tests``, ``--skip-bundle``, ``--check-only`` and ``--keep-going`` to restrict the steps; the media of each game are listed in the ``BUNDLES`` table of the script.
+
 
 Generation of PDF scenario files and other documents
 =======================================================
