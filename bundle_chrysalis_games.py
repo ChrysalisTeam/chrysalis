@@ -34,30 +34,39 @@ LANGUAGES = ("fr", "en")
 RELEASES_DIR = REPO_ROOT / "___releases"
 DATE_PREFIX_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})_")
 
-# Per game: the ZIP base name (language and date are added), and the media files/folders (relative to the game folder)
+# Per game: the ZIP base name (language and date are added), the minimum number of PDFs expected per language
+# (the current counts, so that documents silently no longer generated are detected; raise it when adding documents),
+# and the media files/folders (relative to the game folder)
 # to include next to the generated documents. Missing media entries are reported as errors.
 BUNDLES = {
     "rpg_descent": dict(
         name="jdr_chrysalis_descent",
+        min_pdfs=5,
         media=["audio", "video", "MAP_OF_FULL_GAME.png", "Slideshow.odp", "Slideshow_export.ppt"]),
     "rpg_sentience": dict(
         name="jdr_chrysalis_sentience",
+        min_pdfs=1,
         media=["chrysalis_sentience_poster_by_Myrtille_Stcherbanioff_dark.jpg",
                "chrysalis_sentience_poster_by_Myrtille_Stcherbanioff_highlighted.jpg"]),
     "rpg_skeletons": dict(
         name="jdr_chrysalis_skeletons",
+        min_pdfs=2,
         media=[]),  # The map is generated (PDF), the ODP sources are not distributed
     "mysteryparty_archives": dict(
         name="mystery_party_chrysalis_archives_maupertuis",
+        min_pdfs=134,
         media=["audio", "images", "teasers"]),
     "mysteryparty_cromlech": dict(
         name="mystery_party_chrysalis_cromlech",
+        min_pdfs=19,
         media=[]),
     "mysteryparty_mindstorm": dict(
         name="mystery_party_chrysalis_mindstorm_standalone",
+        min_pdfs=140,
         media=["audio", "images", "lg_manor_map_english.png", "Chalkboard-dark.jpg", "Chalkboard-light.jpg"]),
     "alternate_reality_game_auction": dict(
         name="alternate_reality_game_chrysalis_auction",
+        min_pdfs=2,
         media=["audio", "images", "video", "encrypted", "personal_files", "AI"]),
 }
 
@@ -151,9 +160,11 @@ def smoke_test(games, languages, build_start, report):
             files = sorted(p for p in folder.rglob("*") if p.is_file())
             pdfs = [p for p in files if p.suffix.lower() == ".pdf"]
             pdf_counts[lang] = len(pdfs)
-            if not pdfs:
-                report.error("%s: no PDF generated" % label)
-                continue
+            if len(pdfs) < BUNDLES[game]["min_pdfs"]:
+                report.error("%s: only %d PDF(s) generated, at least %d expected (min_pdfs in BUNDLES)"
+                             % (label, len(pdfs), BUNDLES[game]["min_pdfs"]))
+                if not pdfs:
+                    continue
             errors_before = len(report.errors)
             for path in files:
                 relative = path.relative_to(folder).as_posix()
@@ -271,8 +282,9 @@ def check_zips(games, languages, date, report):
             if missing:
                 report.error("%s: %d expected file(s) missing, e.g. %s" % (label, len(missing), missing[0]))
             pdf_count = sum(1 for n in names if n.lower().endswith(".pdf"))
-            if pdf_count == 0:
-                report.error("%s: no PDF inside" % label)
+            if pdf_count < BUNDLES[game]["min_pdfs"]:
+                report.error("%s: only %d PDF(s) inside, at least %d expected" % (
+                    label, pdf_count, BUNDLES[game]["min_pdfs"]))
             print("%-60s valid, %4d files (%d PDFs): %s" % (
                 label, len(names), pdf_count, "OK" if not missing else "PROBLEMS"), flush=True)
 
