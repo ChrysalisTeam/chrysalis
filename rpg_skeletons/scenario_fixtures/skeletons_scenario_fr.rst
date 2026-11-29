@@ -198,7 +198,7 @@ SAPHIR (semi-atlante) :
 - Impose aux autres de ne plus faire de mal aux espèces qu'elle a déjà recueillies (les forçant peu à peu vers le végétarisme, à leur grand dam)
 - Aimait se faire appeler "princesse" par la garde, mais plus maintenant
 - Se plaint que le mage Childéric parlait depuis longtemps de reprendre son errance initiatique, mais qu'il a quitté le donjon trop brutalement, sans même dire au revoir, et que ça la blesse ; il était comme un oncle pour elle ; il ne répond même pas à ses messages envoyés par la **"boîte messagère"** *(FOULQUES entend cela à un moment)*.
-- Si quelqu'un évoque auprès d'elle un **purinoir** (voir "le fond de l'affaire") : cela la choque, elle se referme durablement sur elle-même, meurtrie et terrifiée que son père ait pu divulguer leur secret
+- Si quelqu'un évoque auprès d'elle un **purinoir** (voir "Le fond de l'affaire") : cela la choque, elle se referme durablement sur elle-même, meurtrie et terrifiée que son père ait pu divulguer leur secret
 
 
 Jardins et potager
@@ -268,7 +268,7 @@ Ossuaire : il a sa propre porte, dont EULALIE a aussi la clé. Des os d'aventur
 Glacier : il ne s'ouvre que depuis la dépècerie. Salle glaciale, autoréfrigérée par une invention de FOULQUES, où pendent des quartiers de viande (la "viande du donjon" promise aux rats musqués, et les recettes aux épices de FOULQUES). Rien d'autre d'intéressant.
 
 
-Tour - Chambres
+Tour - chambres
 ------------------
 
 Devant les chambres, une petite **galerie de portraits** réalisés au fusain par CONRAD : le mage Childéric (grand et mince, long visage très fin), le mage Parcival (petit et trapu, a une **dent en or**), et plusieurs, évolutives, de SAPHIR.

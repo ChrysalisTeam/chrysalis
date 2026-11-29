@@ -191,7 +191,7 @@ SAPHIR (half-Atlantean):
 - Initially dressed in classy green velvet
 - (Adoptive) daughter of Magus Parcival; the close guard says she was found in a "silk Moses basket, guarded by a pack of wolves"
 - Was previously taught by Magus Childeric
-- Initially, revises her geography, via the **magic mirror**, with **Druid Galien**, a distant friend of her father's
+- Initially, revises her geography, via the **magic mirror**, with the **Druid Galien**, a distant friend of her father's
 - Loves taking in abandoned, injured, or ageing animals from the forest
 - Wears around her neck a thick **silver necklace with a pearly scallop-shell medallion** at the end (the others forbid her to take it off)
 - Makes the others stop harming the species she has already taken in (gradually pushing them towards vegetarianism, much to their dismay)
