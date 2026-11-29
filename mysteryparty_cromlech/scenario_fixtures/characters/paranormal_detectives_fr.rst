@@ -29,6 +29,10 @@ Les autres détectives sont en revanche prioritaires pour mener les entretiens, 
 GREFFE
     Le/la greffier.ère est responsable de la prise de notes au cours de l'enquête. C'est cette personne qui va, en outre, partager ses résultats avec les autres groupes de détectives ainsi que les autorités judiciaires.
 
+.. raw:: pdf
+
+    FrameBreak 100
+
 PSYKISME
     Le/la psyker possède des dons de spiritisme avancés, qui lui permettent de communiquer, par la pensée, avec des fantômes. Ce sont les fantômes qui contactent les psykers le moment venu.
 

@@ -1,0 +1,5 @@
+---
+# Slightly more compact text than layout_large_fonts, for the documents whose public part must fit on one page
+styles:
+  base: {fontSize: 12, leading: 16}
+  heading2: {fontSize: 17, spaceBefore: 11}

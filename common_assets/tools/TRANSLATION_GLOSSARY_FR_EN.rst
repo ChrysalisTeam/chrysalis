@@ -3350,8 +3350,8 @@ Mystery Party: Cromlech (Le Dernier Voeu des Druides) and common files
    * - « Dernier Voeu des Druides » (Le)
      - "The Druids' Last Wish"
      - Game title and legend name.
-   * - Dernière bataille des Gaulois
-     - The Gauls' Last Battle
+   * - Le Siège d'Uxellodunum
+     - The Siege of Uxellodunum
      - Document title.
    * - Déroulement du jeu - FICHE MJ
      - Game Flow - GM SHEET

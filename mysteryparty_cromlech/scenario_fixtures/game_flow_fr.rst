@@ -125,6 +125,10 @@ On rassemble les joueurs dans la plus grande salle.
 
 Le professeur (joué par l'expert en archéologie du Trésor, ou à défaut par le MJ, voir le manuel du MJ) arrive, excentrique et agité, et récapitule l'histoire de la conquête de la Gaule, de la bataille d'Uxellodunum, puis évoque avec scepticisme quelques légendes l'entourant. À la fin de sa leçon, il remet à chaque groupe un exemplaire du papier sur les symboles de la mythologie gauloise, ainsi que du document "Le Siège d'Uxellodunum", qui reprend sa leçon.
 
+.. raw:: pdf
+
+    FrameBreak 100
+
 Trame de la leçon (environ 10 minutes) :
 
 - "52 av. J.-C. : à Alésia, Vercingétorix se rend à Jules César. La Gaule est conquise... enfin, presque !"
@@ -220,6 +224,10 @@ Scène finale
 
     Le Druide, triomphant, en français approximatif : "Le Dernier Vœu des Druides... est exaucé !"
 
+
+.. raw:: pdf
+
+    FrameBreak 190
 
 Debriefing
 ---------------------------------

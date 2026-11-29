@@ -1,9 +1,9 @@
-ALL GAME ITEMS
-================================
+{% if language == "fr" %}TOUS LES OBJETS DU JEU{% else %}ALL GAME ITEMS{% endif %}
+################################################################
 
 {% for section_title, section_items in items_per_section.items() %}
 
-SECTION: {{section_title|dangerous_render|trim}}
+{% if language == "fr" %}SECTION :{% else %}SECTION:{% endif %} {{section_title|dangerous_render|trim}}
 ===================================================================================================================
 
 {% for section_item in section_items %}

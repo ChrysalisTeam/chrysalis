@@ -125,6 +125,10 @@ The players are gathered in the largest room.
 
 The professor (played by the archaeology expert of the Treasure, or failing that by the GM, see the GM manual) arrives, eccentric and agitated, and recaps the history of the conquest of Gaul and the battle of Uxellodunum, then sceptically touches on a few legends surrounding it. At the end of his lesson, he gives each group a copy of the paper with the symbols of Gaulish mythology, as well as of the document "The Siege of Uxellodunum", which sums up his lesson.
 
+.. raw:: pdf
+
+    FrameBreak 100
+
 Outline of the lesson (about 10 minutes):
 
 - "52 BC: at Alesia, Vercingetorix surrenders to Julius Caesar. Gaul is conquered... well, almost!"
@@ -220,6 +224,10 @@ Final Scene
 
     The Druid, triumphant, in broken English: "The Druids' Last Wish... is granted!"
 
+
+.. raw:: pdf
+
+    FrameBreak 190
 
 Debriefing
 ---------------------------------

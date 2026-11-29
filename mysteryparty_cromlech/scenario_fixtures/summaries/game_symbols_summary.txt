@@ -1,4 +1,4 @@
-Scenario symbols
+{% if language == "fr" %}Symboles du scénario{% else %}Scenario symbols{% endif %}
 ======================
 
 {% macro display_symbol_values(values) %}{% for value in values|map("replace", "
@@ -8,14 +8,14 @@ Scenario symbols
 
 {% if symbols_registry %}
 
-*Symbol values are still considered the same if they vary only by casing or inserted newlines.*
+*{% if language == "fr" %}Les valeurs d'un symbole sont considérées identiques si elles ne varient que par la casse ou des retours à la ligne.{% else %}Symbol values are still considered the same if they vary only by casing or inserted newlines.{% endif %}*
 
 .. list-table::
    :widths: 60 40
    :header-rows: 1
 
-   * - Symbol name
-     - Symbol value(s)
+   * - {% if language == "fr" %}Nom du symbole{% else %}Symbol name{% endif %}
+     - {% if language == "fr" %}Valeur(s) du symbole{% else %}Symbol value(s){% endif %}
 
 {% for symbol_name, symbol_values in symbols_registry.items()|sort %}
    * - {{ symbol_name }}
@@ -24,6 +24,6 @@ Scenario symbols
 
 {% else %}
 
-*No game symbols have been found in scenario documents.*
+*{% if language == "fr" %}Aucun symbole de jeu trouvé dans les documents du scénario.{% else %}No game symbols have been found in scenario documents.{% endif %}*
 
 {% endif %}

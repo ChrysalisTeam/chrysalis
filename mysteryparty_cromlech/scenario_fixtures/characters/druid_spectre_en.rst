@@ -25,6 +25,10 @@ In the real world, private detectives have arrived on the premises; but to your 
 
 You can only make yourself understood (in the players' own language) by the **psykers**, those detectives who have additional mental powers; to do so you must step a little aside with them, to establish the mental link and be able to speak to them.
 
+.. raw:: pdf
+
+    FrameBreak 100
+
 Your goal is to turn the players against Andrea and his allies, by lying skilfully:
 
 - Initially, you can make them believe that these artefacts are very precious, that they are the last remnants of your civilisation, and that you want them to stay with the worthy du Guesclin family. You claim that Andrea is after these artefacts for villainous motives.

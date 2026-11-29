@@ -34,6 +34,8 @@ Today, you opened up at **{% symbol "10:00 in the morning" for "cromlech_opening
 
 **{% symbol "Ryan Parker" for "reporter_name" %}, one of the regulars**, asked you whether you had come across young **Andrea** this morning. He seemed worried.
 
+The Curator, who had been away since the morning (at a ceremony in town, he told you), dropped back into the library **{% symbol "shortly before noon" for "curator_return_time_on_d_day" %}**.
+
 Suddenly, gendarmes arrived, with a flock of private investigators. You heard talk of a "disappearance", and it was at that moment that you noticed the ancient gladius was no longer in its scabbard. {% xfact "le glaive antique a disparu le jour j" %}
 
 **You are a little overwhelmed by the turn of events – why all this fuss over a missing replica? But you are now waiting for the constabulary to question everyone, and for things to become clearer.**

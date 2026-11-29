@@ -34,6 +34,8 @@ Aujourd'hui, vous avez ouvert les lieux à **{% symbol "10h du matin" for "heure
 
 **{% symbol "Ryan Parker" for "nom_du_reporter" %}, un des habitués du lieu**, vous a demandé si vous aviez croisé le jeune **Andrea** ce matin. Il semblait inquiet.
 
+Le Conservateur, absent depuis le matin (une cérémonie en ville, vous a-t-il dit), est repassé à la bibliothèque **{% symbol "peu avant midi" for "heure_retour_conservateur_le_jour_j" %}**.
+
 Soudain, des gendarmes sont arrivés, avec une flopée d'enquêteurs privés. Vous avez entendu parler d'une "disparition", et c'est à ce moment-là que vous avez remarqué que le glaive antique n'était plus dans son fourreau. {% xfact "le glaive antique a disparu le jour j" %}
 
 **Vous êtes un peu dépassé par la tournure des évènements – pourquoi tant de tapage pour une réplique disparue ? Mais vous attendez désormais que la maréchaussée interroge tout le monde, et que les choses s'éclaircissent.**

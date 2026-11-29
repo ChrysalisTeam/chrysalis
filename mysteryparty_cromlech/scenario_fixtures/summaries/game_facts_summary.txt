@@ -1,4 +1,4 @@
-Facts and involved characters
+{% if language == "fr" %}Faits et personnages concernés{% else %}Facts and involved characters{% endif %}
 ====================================
 
 {% macro display_fact_names(listing) %}{% for name, data in listing.items()|sort %}{% if not loop.first %}, {% endif %}{% if data["is_author"] %}**{% endif %}{{name}}{% if data["is_author"] %}**{% endif %}{% if data["in_cheat_sheet"] %}\*{% endif %}{% endfor %}{% endmacro %}
@@ -7,14 +7,14 @@ Facts and involved characters
 
 {% if facts_registry %}
 
-*Characters who are author of a fact are marked in bold; if this fact is in their cheat sheet too, their name is followed by an asterisk.*
+*{% if language == "fr" %}Les personnages auteurs d'un fait sont en gras ; si ce fait figure aussi dans leur aide-mémoire, leur nom est suivi d'un astérisque.{% else %}Characters who are author of a fact are marked in bold; if this fact is in their cheat sheet too, their name is followed by an asterisk.{% endif %}*
 
 .. list-table::
    :widths: 50 50
    :header-rows: 1
 
-   * - Fact name
-     - Fact knower(s)
+   * - {% if language == "fr" %}Nom du fait{% else %}Fact name{% endif %}
+     - {% if language == "fr" %}Personnage(s) qui le connaissent{% else %}Fact knower(s){% endif %}
 
 {% for fact, knowers in facts_registry.items()|sort %}
    * - {{ fact[0]|title }}{{ fact[1:] }}
@@ -23,6 +23,6 @@ Facts and involved characters
 
 {% else %}
 
-*No game facts have been found in scenario documents.*
+*{% if language == "fr" %}Aucun fait de jeu trouvé dans les documents du scénario.{% else %}No game facts have been found in scenario documents.{% endif %}*
 
 {% endif %}

@@ -25,6 +25,8 @@ Today, you had an appointment for a weekly catch-up with Andrea at the opening o
 
 Horrified, you then contacted, by courier, the people designated by Andrea; among them **his mother, the Italian diplomat**. And within {% symbol "1 hour" for "reporter_wait_for_police_on_d_day_delay" %}, the premises were swarming with an army of gendarmes and investigators.
 
+The Curator, who had been away all morning, only reappeared **{% symbol "shortly before noon" for "curator_return_time_on_d_day" %}**, just before the forces of law and order arrived.
+
 **You now remain at the disposal of law enforcement, determined to understand what has become of your friend – however terrible it may be.**
 
 What you know about the Curator

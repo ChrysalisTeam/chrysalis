@@ -64,6 +64,8 @@
   "groups":
 
     "non_playable_characters":
+      "settings":
+        "rst2pdf_extra_args": "--stylesheets=layout_large_fonts,layout_compact_one_page"  # NPC sheets: 12pt text, so that page breaks leave no near-empty last page
       "variables":
 
       "sheets":
@@ -99,6 +101,8 @@
           "full_sheet":
             - "documents/article_about_the_cromlech_of_lyon_{lang}.rst"
         "ancient_artefacts_description":
+          "settings":
+            "rst2pdf_extra_args": "--stylesheets=layout_large_fonts,layout_compact_one_page"  # the public part (page 1) must fit on one page
           "full_sheet":
             - "documents/ancient_artefacts_description_{lang}.rst"
         "andrea_message_in_grimoire":

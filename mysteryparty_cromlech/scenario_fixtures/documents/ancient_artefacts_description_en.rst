@@ -1,4 +1,4 @@
-The Cromlech Treasure - NPC SHEET
+The Cromlech Treasure
 #######################################
 
 *Here is the current state of the archaeological knowledge that has been gathered about the ancient artefacts held in this library-museum.*

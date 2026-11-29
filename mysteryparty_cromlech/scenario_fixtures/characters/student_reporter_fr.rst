@@ -25,6 +25,8 @@ Aujourd'hui, vous aviez rendez-vous pour un point hebdomadaire avec Andrea à l'
 
 Horrifié, vous avez alors interpellé, via un coursier, les personnes désignées par Andrea ; parmi lesquelles **sa mère, diplomate italienne**. Et en {% symbol "1h" for "délai_attente_police_par_reporter_le_jour_j" %}, les lieux étaient quadrillés par une armée de gendarmes et d'enquêteurs.
 
+Le Conservateur, absent toute la matinée, n'est réapparu que **{% symbol "peu avant midi" for "heure_retour_conservateur_le_jour_j" %}**, juste avant l'arrivée des forces de l'ordre.
+
 **Vous vous tenez désormais à la disposition des forces de l'ordre, déterminé à comprendre ce qu'il est advenu de votre ami – aussi terrible cela soit-il.**
 
 Ce que vous savez sur le Conservateur

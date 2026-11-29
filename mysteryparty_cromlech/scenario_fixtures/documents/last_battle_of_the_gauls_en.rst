@@ -31,6 +31,8 @@ Drappes, a captive, refuses food for several days and dies. Meanwhile, Lucterius
     :align: center
     :width: 95%
 
+*(The place names on this map are in French.)*
+
 [BR]
 
 What Legend says
