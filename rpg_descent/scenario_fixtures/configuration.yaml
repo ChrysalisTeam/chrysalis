@@ -19,7 +19,7 @@
 "sheet_generation":
 
   "sheets":
-    "master_script":
+    "descent_scenario":
       "full_sheet": "master_script_{lang}.rst"
 
   "groups":
