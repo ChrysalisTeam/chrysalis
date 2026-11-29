@@ -23,7 +23,7 @@ Bien avant le jeu, entre MJs et PNJs :
 - mettre en place l'enregistrement complet de la murder, le son compris si possible
 - maquillages : pour vieillir un personnage, dessiner des rides avec un crayon noir type khole de manière fine et estomper, ou alors avec un fard gris ; ou mieux, marquer les cernes avec un fard foncé et griser les cheveux
 
-- ALERTER SUR LES PLATS A ALLERGIE : "OBSIDIAN : Allergie au fromage de chèvre (et quelques autres mais je sais me débrouiller pour les éviter, et elles ne sont pas graves)."
+- ALERTER SUR LES PLATS A ALLERGIE (demander à l'avance aux joueurs leurs allergies alimentaires)
 
 
 - fonctionnement des PNJs :
@@ -162,7 +162,7 @@ HEURE 0:30
 
 - Lydia reçoit un appel de son adversaire politique {% symbol "Mundlish Odalisc" for "lydia_adversary_name" %}, qui fait un chantage pour qu'elle se retire de la course politique, sous peine de voir apparaître des éléments compromettants sur le passé d'Opal
 
-- rapport médical 2 : les examens médicaux révèlent des dysfonctionnements du cœur à cause de glucosides cardiotoniques (d’autres molécules que la digoxine, comme l’oléandrine, sont aussi englobées par ce test)
+- rapport médical 2 : les examens médicaux révèlent des dysfonctionnements du cœur à cause de glycosides cardiotoniques (d’autres molécules que la digoxine, comme l’oléandrine, sont aussi englobées par ce test)
 
 - le majordome se fait rabrouer par l’inspecteur, s’il rentre trop en collusion avec les invités ("tous présumés coupables" dixit l’inspecteur)
 

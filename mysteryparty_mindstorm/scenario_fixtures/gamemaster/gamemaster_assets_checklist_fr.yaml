@@ -153,7 +153,7 @@
     # résultats pour les fouilles menées par OBSIDIAN, si objets non déjà récupérés par des joueurs, et en l'absence d'indications supplémentaires qui auraient affiné les recherches...
     - "Perquisition des HALLS : Rien trouvé"
     - "Perquisition du BUREAU : Télégramme de Waden évoquant sa commande de matériel à GemmoKorps (tombé sous un meuble)"
-    - "Perquisition de la BIBLIOTHEQUE : Sac en toile brune avec une note d'Emilos Loakim"
+    - "Perquisition de la BIBLIOTHÈQUE : Sac en toile brune avec une note d'Emilos Loakim"
     - "Perquisition de la CHAMBRE DE LOYD GEORGES : Pharmacologie de la Digoxine (voir ci-dessus)"
     - "Perquisition de la CHAMBRE D'ALPHONSE : Stock d'alcools illégalement importés, cachés sous le matelas"  # pour faire chanter Alphonse...
     - "Perquisition de la CHAMBRE DE RYDJI : Télégramme du {% symbol 'Comte Blispin' for 'lg_close_friend_lord_name' %} pour Rydji"
@@ -175,7 +175,7 @@
   -
     - "LOT 1 (initial) : Lettre de délation de Gégé le Repenti, destinée à Loyd Georges"  # pourrait compromettre un des 2 cambrioleurs du manoir
     - "LOT 2 : Lettre de menaces de Jackoss l'aubergiste, destinée à Alphonse"
-    - "LOT 3 : Lettre de menaces de Lord Mac’Jolt, destinée à Loyd Georges"
+    - "LOT 3 : Lettre de menaces de Lord Mac'Jolt, destinée à Loyd Georges"
     - "LOT 4 : Remboursement du trop-payé pour la blanquette de veau, du Bon Traiteur Salimien (100¤ en liquide)"
     - "LOT 5 : Lettre du Super-intendant Slowdone Spid pour Loyd Georges, concernant Shark"
 

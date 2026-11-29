@@ -23,7 +23,7 @@ Well before the game, between GMs and NPCs:
 - set up the full recording of the murder party, including sound if possible
 - make-up: to age a character, draw fine wrinkles with a black kohl-type pencil and blend, or else with grey eyeshadow; or better, mark the dark circles under the eyes with dark eyeshadow and grey the hair
 
-- WARN ABOUT ALLERGENIC DISHES: "OBSIDIAN: Allergy to goat's cheese (and a few others, but I know how to avoid them, and they are not serious)."
+- WARN ABOUT ALLERGENIC DISHES (ask the players about their food allergies beforehand)
 
 
 - how the NPCs work:
