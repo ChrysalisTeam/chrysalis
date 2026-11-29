@@ -1,4 +1,4 @@
-{# The reports are themselves jinja templates: they are rendered here, with the real identities of characters (gamemaster version) #}
+{# The reports are themselves jinja templates: they are rendered here, with the real identities of characters (gamemaster version); their French-style time keys ("08h-10h") are shown as "08:00-10:00" #}
 
 Manor Surveillance Reports
 ======================================
@@ -8,7 +8,7 @@ Manor Surveillance Reports
 
 {% for report_time, report_data in abilities.house_reports.settings.reports.items()|sort %}
 
-{{ report_time }}
+{{ report_time|replace("h", ":00") }}
 
 {{ report_data.surveillance_analysis|indent(width=4, first=True)|replace(".official_name", ".spoiling_official_name")|dangerous_render }}
 
