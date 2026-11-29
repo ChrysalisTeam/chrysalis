@@ -11,6 +11,8 @@
 <{ title_major_recent_facts }/>
 =========================================================
 
+- il y a dix ans, Lydia, une connaissance de longue date, vous a présenté Khaal, votre fils alors âgé de 2 ans ; vous avez fini par fonder une famille avec eux  {% xfact 'lydia_presented_2_years_old_khaal_to_opal' %}
+- vous avez ensuite développé un réseau de tavernes en Lordanie, en gardant quelques à-côtés discrets dans leurs arrière-salles (mais rien de passible de la prison)  {% xfact 'opal_develops_lordanian_taverns' as author %}
 - depuis 2 ans, vous avez lancé une opération massive de transformation de vos tavernes en établissements haut de gamme, confiée à la société de construction {% symbol "LordaBild" for "opal_construction_contractor" %}  {% xfact 'opal_transform_taverns_into_classy_restaurants' as author %}
 - vos forces déclinent anormalement depuis 1 an  {% xfact 'opal_has_become_ill_for_1_year' as author %}
 - il y a 6 mois, vous avez déménagé près d'Alifir, tandis que Lydia se lançait dans la course au consulat d'Alifir {% xfact 'opal_lydia_moved_to_alifir_villa_6_months_ago' as author %} {% xfact 'lydia_runs_for_alifir_consul_election' %}

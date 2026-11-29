@@ -12,6 +12,10 @@
 =========================================================
 
 {% if standalone %}
+- il y a dix ans, aux deux ans de Khaal, vous l'avez présenté à son père, {{character_properties.opal.official_name}} ; contre toute attente, il a choisi de fonder une famille avec vous  {% xfact 'lydia_presented_2_years_old_khaal_to_opal' as author %}
+
+- installé en Lordanie avec vous, votre mari y a rapidement développé un réseau de tavernes  {% xfact 'opal_develops_lordanian_taverns' %}
+
 - les forces de votre mari déclinent anormalement depuis 1 an  {% xfact 'opal_has_become_ill_for_1_year' %}
 
 - il y a 6 mois, vous avez déménagé près d'Alifir, pour vous lancer dans la course au consulat d'Alifir {% xfact 'opal_lydia_moved_to_alifir_villa_6_months_ago' as author %} {% xfact 'lydia_runs_for_alifir_consul_election' as author %}
@@ -35,7 +39,7 @@
 
 - vous étiez partie, avec Khaal et votre cousine **{% symbol "Isildis" for "lydia_cousin_name" %}**, pour une {% symbol "thalassothérapie dans les monts brumeux (près de la frontière Est de Sabarim)" for "khaal_isildis_location" %}, quitte à manquer la soirée de Loyd Georges  {% xfact "lydia_was_out_of_manor_with_khaal_recently" as author %}
 
-- vous êtes finalement rentrée par dirigeable en début d'après-midi, le jour de la soirée spéciale, en laissant Khaal et votre cousine là-bas.
+- vous êtes finalement rentrée par dirigeable en début d'après-midi, le jour de la soirée spéciale, en laissant Khaal et votre cousine là-bas : c'est un bon alibi pour la veille au soir, mais il révèle où se trouve Khaal  {% xfact "lydia_alibi_is_revealing" as author %}
 
 
 

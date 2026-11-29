@@ -8,7 +8,7 @@ Your main task is to protect Sabarim from the many external and internal threats
 
 <{ obsidian_main_objectives_to_defend_sabarim }/>
 
-**The Voluto Affair** also retains its importance; while waiting to obtain investigations into the professor's Anthropia account, and perhaps to recover the surveillance recordings of the Alifir Academy, you can always look into his former colleagues: {% symbol "Doctor Marloff of the applied optics department, the young physicist Waden Shaw, and Professor Idn Gark of the New Energies division" for "voluto_suspicious_colleagues" %}. {% xfact "voluto_death_day_academy_recordings_disappeared" %} {% xfact 'agent_mission_investigate_voluto' %}
+**The Voluto Affair** also retains its importance; while waiting to obtain investigations into the professor's Anthropia account, and perhaps to recover the surveillance recordings of the Alifir Academy, you can always look into his former colleagues: {% symbol "Doctor Marloff of the applied optics department, the young physicist Waden Shaw, and Professor Idn Gark of the New Energies division" for "voluto_suspicious_colleagues" %}. {% xfact "voluto_death_day_academy_recordings_disappeared" %} {% xfact "voluto_anthropia_account_is_being_investigated_by_sabariths" %} {% xfact 'agent_mission_investigate_voluto' %}
 
 Above all, no one must learn that the professor died because of you: his heart gave out when you pinned him to the ground, during the search of his home (the affair was hushed up).
 
