@@ -170,7 +170,7 @@ Ils obéissent uniquement au personnage (figurant ou joueur) portant un **bracel
 
 Les robots voient les vivants et les avatars, mais PAS les fantômes. Ils sont visibles par tous.
 
-Ils sont globalement lents et rigides dans leurs mouvements. Mais ils disposent d'une **grande force physique** : en cas d'empoignade, ils gagneraient facilement contre un humain. Leurs mécanismes ne supportent cependant pas les objets de type ULTRA-LOURD, qu'ils **ne peuvent pas déplacer** ; seul le Gardien des Bois en est capable.
+Ils sont globalement lents et rigides dans leurs mouvements. Mais ils disposent d'une **grande force physique** : en cas d'empoignade, ils gagneraient facilement contre un humain. Leurs mécanismes ne supportent cependant pas les objets de type ULTRA-LOURD, qu'ils **ne peuvent pas déplacer** ; seul le Gardien des bois en est capable.
 
 Ils sont sensibles aux attaques physiques et magiques (hormis les poisons bien sûr), mais pas aux attaques sacrées (ex. des fantômes).
 Plus précisément, ils craignent les explosifs et les coups d'épée, mais peu les projectiles (balles ou flèches).
@@ -676,7 +676,7 @@ Avec le bon rituel du grimoire {% symbol "Thanatologue" for "book_of_the_dead" %
 {% endmacro %}
 <{ injury_cases_and_remedies }/>
 
-*Si le Gardien des Bois meurt, les objets ULTRA-LOURDS restent hors de portée jusqu'à sa zombification ; aucun n'est indispensable pour finir le jeu (3 bijoux suffisent pour le trésor, et les autres usages de ces objets ont des alternatives).*
+*Si le Gardien des bois meurt, les objets ULTRA-LOURDS restent hors de portée jusqu'à sa zombification ; aucun n'est indispensable pour finir le jeu (3 bijoux suffisent pour le trésor, et les autres usages de ces objets ont des alternatives).*
 
 
 Événements rythmant le jeu
@@ -775,7 +775,7 @@ Il ne vise évidemment **jamais la tête** des participants, par sécurité.
 Face à cet automate :
 
 - Tous les protagonistes sont vulnérables
-- Le Gardien des Bois est protégé, au torse seulement, par l'armure de l'arkonte ; ses fléchettes d'{% symbol "Iridium" for "parcival_woodsman_arrows_metal" %} peuvent légèrement handicaper l'automate tueur, mais guère plus, hormis un coup parfait en plein coeur, qui serait fatal ; il a déjà entendu parler de ce genre de chimères mécaniques. {% xfact "parcival_woodsman_knows_about_parasited_automatons" %}
+- Le Gardien des bois est protégé, au torse seulement, par l'armure de l'arkonte ; ses fléchettes d'{% symbol "Iridium" for "parcival_woodsman_arrows_metal" %} peuvent légèrement handicaper l'automate tueur, mais guère plus, hormis un coup parfait en plein coeur, qui serait fatal ; il a déjà entendu parler de ce genre de chimères mécaniques. {% xfact "parcival_woodsman_knows_about_parasited_automatons" %}
 - Aller à l'empoignade est proscrit par sécurité, mais serait de toute façon suicidaire étant donnée la force physique des automates.
 - Les sortilèges des diacres sont en théorie inutilisables, car l'automate bouge trop, par exemple, pour être mis en stase dans un pentacle.
 - Si un protagoniste possède le {% symbol 'Dominion' for 'androids_command_bracelet_name' %}, le bracelet de commandement des automates, il peut donner des ordres à l'automate tueur, et ainsi créer un conflit qui va le confondre et le ralentir (car le robot oscillera entre l'ordre de tuer, et celui de ne pas le faire).
@@ -1116,7 +1116,7 @@ Mais il existe certaines façons de l'atteindre :
 {# NOPE for now - Soit confectionner et lui faire boire une **potion magique d’autocombustion**, qui va retourner sa puissance magique contre lui ; cette potion doit impérativement lui être apportée suffisamment tôt, et par l’automate, pour qu’il ne soit pas soupçonneux. #}
 {# NOPE for now - Soit reconstituer un pentacle de renvoi ailleurs TOO HARD, et utiliser le Tome 3 dessus pour expulser le Druide du monde des humains (mais attention il ne faut pas qu’il voie cela, il faut donc le détourner s’il vient voir ce que font les joueurs).  #}
 
-- Soit ensorceler une fléchette d'arbalète pour qu’elle devienne **inévitablement létale** ; c’est un sortilège sombre du Thanatologue, le {% symbol "Sacrifice de Zarathoustra" for "unavoidable_bullet_spell_name" %}, qui exige la mort volontaire de **trois joueurs** pour créer une "arme qui ne pardonne pas". Cette fléchette se tire avec l'arbalète du Gardien des Bois, que n'importe quel joueur vivant peut utiliser. {% xitem "unavoidable_bullet_spell_from_thanatologue" is needed %}
+- Soit ensorceler une fléchette d'arbalète pour qu’elle devienne **inévitablement létale** ; c’est un sortilège sombre du Thanatologue, le {% symbol "Sacrifice de Zarathoustra" for "unavoidable_bullet_spell_name" %}, qui exige la mort volontaire de **trois joueurs** pour créer une "arme qui ne pardonne pas". Cette fléchette se tire avec l'arbalète du Gardien des bois, que n'importe quel joueur vivant peut utiliser. {% xitem "unavoidable_bullet_spell_from_thanatologue" is needed %}
   L'alchimiste peut recréer des fléchettes grâce à une recette trouvée dans le domaine interdit. {% xfact "parcival_alchemist_can_create_iridium_arrows" %} {% xitem "arrow_recipe_for_alchemist" is needed %}
 
 - Soit la façon la plus efficace : rendre un ritualiste invulnérable aux attaques physiques, toxiques, et magiques, puis l'envoyer détruire massivement les corridors d'outre-monde grâce à l'un de ses **rituels**, et murer ainsi les avatars dans leurs mondes respectifs. {% xfact "diakon_exorcist_knows_how_to_expel_avatars" %}
