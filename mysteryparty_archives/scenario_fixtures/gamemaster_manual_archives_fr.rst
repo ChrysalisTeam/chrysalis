@@ -921,7 +921,7 @@ Pour neutraliser la Bête :
 
 - **L’exorciste** peut faire fuir la Bête pendant quelque temps avec une de ses incantations, ou au contraire l'attirer à lui à rythme lent. {% xfact "diakon_exorcist_can_chase_away_beast_temporarily" %} {% xfact "diakon_exorcist_can_attract_slowed_beast_temporarily" %}
 
-- Le Gardien des bois des Parcival a une fléchette d'arbalète qui peut être **rendue sacrée par l’exorciste**, et donc capable de "tuer" la Bête fantomatique (c'est-à-dire la retransformer en spectre errant aléatoirement). Mais à cause de la malédiction qui clôture la bibliothèque, la Bête reviendrait forcément dans ce cas un peu plus tard, encore plus féroce. {% xfact "diakon_exorcist_can_bless_parcival_woodsman_arrows" %}
+- Le Gardien des bois des Parcival a une fléchette d'arbalète qui peut être **rendue sacrée par l’exorciste**, et donc capable de "tuer" la Bête fantomatique (c'est-à-dire la blesser, et la faire fuir sous la douleur). Mais à cause de la malédiction qui clôture la bibliothèque, la Bête reviendrait forcément dans ce cas un peu plus tard, encore plus féroce. {% xfact "diakon_exorcist_can_bless_parcival_woodsman_arrows" %}
 
 - La Bête avait pour friandises favorites des {% symbol "pierres de lune" for "phosphorescent_pebbles_name" %} ; même si elle ne peut plus les manger, elle se jette dessus quand elle en croise. {% xitem "beast_snack_as_moon_stones" is needed %} {% xfact "beast_is_addicted_to_moon_stones" %}
 

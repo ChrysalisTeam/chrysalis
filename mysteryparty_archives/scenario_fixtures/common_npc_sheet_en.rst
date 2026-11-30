@@ -156,7 +156,7 @@ Note that beings who died of **old age**, like the **Beast**, are not anchored; 
 
 Exceptions to these phase rules: the Beast is now permanently disembodied, and the Thief's switches between wandering and embodiment do not depend on the gong and bell sounds (see their respective sheets).
 
-As a phantom, including the Beast: Pay attention to the **incantations of the Exorcist**, who can drive you away (by switching you back to spectral form) or draw you slowly towards him (whether you are in embodied or spectral form, without changing form); even the Beast does nothing to avoid this Exorcist, because it is not supposed to know his powers. And if you are hit by a sacred dart, you leave at random, moaning in spectral form, for a few minutes, then you go and see the GM discreetly. More details below. {% xfact "beast_does_not_fear_rituals" %}
+As a phantom, including the Beast: Pay attention to the **incantations of the Exorcist**, who can drive you away (by switching you back to spectral form) or draw you slowly towards him (whether you are in embodied or spectral form, without changing form); even the Beast does nothing to avoid this Exorcist, because it is not supposed to know his powers. And if you are hit by a sacred dart, you flee at random in pain, moaning in spectral form, for a few minutes, then you go and see the GM discreetly. More details below. {% xfact "beast_does_not_fear_rituals" %}
 
 
 The exorcism spells affecting the phantoms

@@ -156,7 +156,7 @@ Noter que les êtres morts de **vieillesse**, comme la **Bête**, ne sont pas an
 
 Exceptions à ces règles de phases : la Bête est désormais en permanence désincarnée, et les passages du voleur entre errance et incarnation ne dépendent pas des sons de gong et de cloches (voir leurs fiches respectives).
 
-En tant que fantôme, y compris la Bête : Prêtez attention aux **incantations de l'exorciste**, qui peut vous chasser (en vous repassant en forme spectrale) ou vous attirer lentement à lui (que vous soyez sous forme incarnée ou spectrale, sans changer de forme) ; même la Bête ne fait rien pour éviter cet exorciste, car elle n'est pas censée connaitre ses pouvoirs. Et si vous êtes touché par une fléchette sacrée, vous partez au hasard, en gémissant sous forme spectrale, pendant quelques minutes, puis vous allez voir le MJ discrètement. Plus de détails ci-dessous. {% xfact "beast_does_not_fear_rituals" %}
+En tant que fantôme, y compris la Bête : Prêtez attention aux **incantations de l'exorciste**, qui peut vous chasser (en vous repassant en forme spectrale) ou vous attirer lentement à lui (que vous soyez sous forme incarnée ou spectrale, sans changer de forme) ; même la Bête ne fait rien pour éviter cet exorciste, car elle n'est pas censée connaitre ses pouvoirs. Et si vous êtes touché par une fléchette sacrée, vous fuyez au hasard sous la douleur, en gémissant sous forme spectrale, pendant quelques minutes, puis vous allez voir le MJ discrètement. Plus de détails ci-dessous. {% xfact "beast_does_not_fear_rituals" %}
 
 
 Les sorts d'exorcisme affectant les fantômes
