@@ -46,6 +46,9 @@ PRIVATE_DATA_GAMES = {"mysteryparty_archives", "mysteryparty_mindstorm"}  # Game
 # (the current counts, so that documents silently no longer generated are detected; raise it when adding documents),
 # and the media files/folders (relative to the game folder)
 # to include next to the generated documents. Missing media entries are reported as errors.
+# Media files named "*_<other language>.*" (e.g. vocal enigmas) are left out of the bundle of a language.
+# Optional "project_files": files of the "scenario_fixtures" folder ("{lang}" is replaced by the language), which
+# are included at the same relative path as the generated documents.
 BUNDLES = {
     "rpg_descent": dict(
         name="jdr_chrysalis_descent",
@@ -63,7 +66,9 @@ BUNDLES = {
     "mysteryparty_archives": dict(
         name="mystery_party_chrysalis_archives_maupertuis",
         min_pdfs=73,
-        media=["audio", "images", "teasers"]),
+        media=["audio", "images", "teasers"],
+        # Printable ODT files (of the language of the bundle), next to the generated documents of the same folder
+        project_files=["miscellaneous/gamemaster_assets_boxes_labels_{lang}.odt"]),
     "mysteryparty_cromlech": dict(
         name="mystery_party_chrysalis_cromlech",
         min_pdfs=19,
@@ -251,6 +256,11 @@ def iter_files(root):
             yield Path(dirpath) / name
 
 
+def is_other_language_file(path, lang):
+    """Tell whether a file is named for another supported language, like "vocal_enigma_en.mp3" when lang is "fr"."""
+    return any(path.stem.lower().endswith("_" + other) for other in LANGUAGES if other != lang)
+
+
 def collect_entries(game, lang, report):
     """Return the (source path, relative path in the ZIP) pairs of a game bundle, and report missing sources."""
     game_folder = REPO_ROOT / game
@@ -269,7 +279,16 @@ def collect_entries(game, lang, report):
         if source.is_dir() and not media_files:
             report.error("%s: media folder %s is empty" % (game, media))
         for path in media_files:
+            if is_other_language_file(path, lang):
+                continue
             entries.append((path, path.relative_to(game_folder).as_posix()))
+    for project_file in BUNDLES[game].get("project_files", []):
+        relative = project_file.format(lang=lang)
+        source = game_folder / PROJECT_FOLDER_NAME / relative
+        if not source.is_file():
+            report.error("%s: project file %s does not exist" % (game, relative))
+            continue
+        entries.append((source, relative))
     return entries
 
 
