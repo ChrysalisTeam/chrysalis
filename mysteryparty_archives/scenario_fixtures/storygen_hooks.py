@@ -19,12 +19,12 @@ IMPORTANT_MARKER = " IMPORTANT"
 
 DOCUMENT_TITLES = dict(
     fr=dict(game_title="Les archives secrètes des Maupertuis",
-            common_lore_and_game_rules="Univers et Règles du Jeu",
-            common_npc_information="Compléments des Figurants",
+            common_lore_and_game_rules="Univers et Règles",
+            common_npc_information="Guide des Figurants",
             table_of_contents="Table des Matières"),
     en=dict(game_title="The Secret Archives of the Maupertuis",
-            common_lore_and_game_rules="Game Universe and Rules",
-            common_npc_information="NPC Actors' Supplements",
+            common_lore_and_game_rules="Universe and Rules",
+            common_npc_information="NPC Actors' Guide",
             table_of_contents="Table of Contents"),
 )
 
