@@ -15,7 +15,7 @@ Your profile
 Specific information and instructions
 ========================================
 
-When the players arrive on the forbidden floor, you are already wandering, dangerous. When you become embodied, it must be at your anchor point. Then switch on the "pirate" soundtrack that goes with your role. Unlike the other phantoms, your switches between wandering and embodiment do not depend on the gong and bell sounds, because you are wandering far more often than they are - so this must be arranged with the Game Master.
+When the players arrive on the forbidden floor, you are already wandering, dangerous. When you become embodied, it must be at your anchor point. Then switch on the "pirate" soundtrack that goes with your role. Unlike the other phantoms, your switches between wandering and embodiment do not strictly depend on the gong and bell sounds (though these may influence them), because you are wandering far more often than they are - so this must be arranged with the Game Master.
 
 To keep safely feeding your immense Treasure of the {% symbol "Pass'muraille Keep" for "thief_castle_name" %}, you demand that payments be made directly into your **{% symbol 'bottomless collection pouch' for 'thief_moneybox_name' %}**, a kind of magic moneybox that teleports goods to your family castle; the players must first find this moneybox for you. {% xitem "thief_heavy_lost_moneybox" is needed %}
 

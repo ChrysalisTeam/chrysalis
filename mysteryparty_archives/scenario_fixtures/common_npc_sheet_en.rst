@@ -154,7 +154,7 @@ The Diakons can detach the dead from their spiritual anchoring; but the released
 
 Note that beings who died of **old age**, like the **Beast**, are not anchored; they roam freely whether embodied or wandering; the rest of the rules apply to them identically. {% xfact "beings_dead_naturally_are_not_anchored" %}
 
-Exceptions to these phase rules: the Beast is now permanently disembodied, and the Thief's switches between wandering and embodiment do not depend on the gong and bell sounds (see their respective sheets).
+Exceptions to these phase rules: the Beast is now permanently disembodied, and the Thief's switches between wandering and embodiment do not strictly depend on the gong and bell sounds, though these may influence them (see their respective sheets).
 
 As a phantom, including the Beast: Pay attention to the **incantations of the Exorcist**, who can drive you away (by switching you back to spectral form) or draw you slowly towards him (whether you are in embodied or spectral form, without changing form); even the Beast does nothing to avoid this Exorcist, because it is not supposed to know his powers. And if you are hit by a sacred dart, you flee at random in pain, moaning in spectral form, for a few minutes, then you go and see the GM discreetly. More details below. {% xfact "beast_does_not_fear_rituals" %}
 
