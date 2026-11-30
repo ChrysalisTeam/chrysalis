@@ -47,6 +47,7 @@ PRIVATE_DATA_GAMES = {"mysteryparty_archives", "mysteryparty_mindstorm"}  # Game
 # and the media files/folders (relative to the game folder)
 # to include next to the generated documents. Missing media entries are reported as errors.
 # Media files named "*_<other language>.*" (e.g. vocal enigmas) are left out of the bundle of a language.
+# Optional "excluded_media": files of the media folders (relative to the game folder) which are NOT bundled.
 # Optional "project_files": files of the "scenario_fixtures" folder ("{lang}" is replaced by the language), which
 # are included at the same relative path as the generated documents.
 BUNDLES = {
@@ -68,7 +69,9 @@ BUNDLES = {
         min_pdfs=73,
         media=["audio", "images", "teasers"],
         # Printable ODT files (of the language of the bundle), next to the generated documents of the same folder
-        project_files=["miscellaneous/gamemaster_assets_boxes_labels_{lang}.odt"]),
+        project_files=["miscellaneous/gamemaster_assets_boxes_labels_{lang}.odt"],
+        # Specific to a French association (Clivra), not to be distributed
+        excluded_media=["teasers/Teaser_mystery_party_Maupertuis_generic.mp4"]),
     "mysteryparty_cromlech": dict(
         name="mystery_party_chrysalis_cromlech",
         min_pdfs=19,
@@ -279,7 +282,7 @@ def collect_entries(game, lang, report):
         if source.is_dir() and not media_files:
             report.error("%s: media folder %s is empty" % (game, media))
         for path in media_files:
-            if is_other_language_file(path, lang):
+            if path.relative_to(game_folder).as_posix() in BUNDLES[game].get("excluded_media", [])                     or is_other_language_file(path, lang):
                 continue
             entries.append((path, path.relative_to(game_folder).as_posix()))
     for project_file in BUNDLES[game].get("project_files", []):
