@@ -3,7 +3,7 @@
 TEXTES DES ÉCRITEAUX ET ÉTIQUETTES EN JEU
 ++++++++++++++++++++++++++++++++++++++++++
 
-*Ces textes sont ceux du document d'étiquettes imprimable "miscellaneous/gamemaster_assets_boxes_labels_fr.odt" (version anglaise : "gamemaster_assets_boxes_labels_en.odt"). Imprimez le document ODT dans la langue de la partie ; cette fiche sert de référence.*
+*Ces textes sont ceux du document d'étiquettes imprimable "gamemaster_assets_boxes_labels_<lang>.odt". Imprimez le document ODT dans la langue de la partie ; cette fiche sert de référence.*
 
 
 Écriteaux "ne pas toucher"

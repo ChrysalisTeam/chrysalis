@@ -3,7 +3,7 @@
 TEXTS OF THE IN-GAME SIGNS AND LABELS
 ++++++++++++++++++++++++++++++++++++++++++
 
-*These texts are those of the printable labels document "miscellaneous/gamemaster_assets_boxes_labels_en.odt" (French version: "gamemaster_assets_boxes_labels_fr.odt"). Print the ODT document in the language of the game; this sheet serves as a reference.*
+*These texts are those of the printable labels document "gamemaster_assets_boxes_labels_<lang>.odt". Print the ODT document in the language of the game; this sheet serves as a reference.*
 
 
 "Do not touch" signs
